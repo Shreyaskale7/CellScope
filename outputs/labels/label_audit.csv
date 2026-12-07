@@ -1,0 +1,35 @@
+battery_id,invalid_discharges,regimes_a,v3_eol,load_aware_eol,status,reason
+B0005,0,2,101.0,106.0,observed,"Later: robust reference, persistence and irreversibility rules"
+B0006,0,2,61.0,61.0,observed,Unchanged
+B0007,0,2,124.0,125.0,observed,"Later: robust reference, persistence and irreversibility rules"
+B0018,0,2,75.0,77.0,observed,"Later: robust reference, persistence and irreversibility rules"
+B0025,0,"3, 4",,,censored,Unchanged
+B0026,0,4,6.0,,censored,v3 crossing was a temporary dip that recovered
+B0027,0,4,,,censored,Unchanged
+B0028,0,2,,,censored,Unchanged
+B0029,0,4,,,censored,Unchanged
+B0030,0,4,,,censored,Unchanged
+B0031,0,4,,,censored,Unchanged
+B0032,0,4,,,censored,Unchanged
+B0033,1,4,,188.0,observed,Newly observed: robust in-regime reference (warm-up or v3 reference was an aborted discharge)
+B0034,1,4,,127.0,observed,Newly observed: robust in-regime reference (warm-up or v3 reference was an aborted discharge)
+B0036,0,2,,,censored,Unchanged
+B0038,0,"1, 2, 4",,,censored,Unchanged
+B0039,2,"1, 2, 4",,,censored,Unchanged
+B0040,0,"1, 2, 4",46.0,,censored,v3 crossing in a cutoff-limited regime (capacity far below the battery's other loads)
+B0041,0,"1, 4",6.0,54.0,observed,v3 crossing in a cutoff-limited regime (capacity far below the battery's other loads)
+B0042,0,"1, 2, 4",42.0,,censored,v3 crossing in a cutoff-limited regime (capacity far below the battery's other loads)
+B0043,0,"1, 2, 4",42.0,,censored,v3 crossing in a cutoff-limited regime (capacity far below the battery's other loads)
+B0044,0,"1, 2, 4",42.0,,censored,v3 crossing in a cutoff-limited regime (capacity far below the battery's other loads)
+B0045,0,1,4.0,19.0,observed,"Later: robust reference, persistence and irreversibility rules"
+B0046,0,1,18.0,42.0,observed,"Later: robust reference, persistence and irreversibility rules"
+B0047,0,1,18.0,29.0,observed,"Later: robust reference, persistence and irreversibility rules"
+B0048,0,1,22.0,45.0,observed,"Later: robust reference, persistence and irreversibility rules"
+B0049,1,2,,6.0,observed,Newly observed: robust in-regime reference (warm-up or v3 reference was an aborted discharge)
+B0050,8,2,5.0,,excluded: erratic capacity,Erratic capacity sequence
+B0051,1,2,,7.0,observed,Newly observed: robust in-regime reference (warm-up or v3 reference was an aborted discharge)
+B0052,0,2,,,excluded: erratic capacity,Erratic capacity sequence
+B0053,0,2,,,censored,Unchanged
+B0054,0,2,,74.0,observed,Newly observed: robust in-regime reference (warm-up or v3 reference was an aborted discharge)
+B0055,0,2,,66.0,observed,Newly observed: robust in-regime reference (warm-up or v3 reference was an aborted discharge)
+B0056,0,2,,,censored,Unchanged

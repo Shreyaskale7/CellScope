@@ -1,0 +1,107 @@
+{
+  "schema_version": 4,
+  "seed": 42,
+  "development_batteries": [
+    "B0005",
+    "B0006",
+    "B0007",
+    "B0018",
+    "B0026",
+    "B0040",
+    "B0043",
+    "B0045",
+    "B0046",
+    "B0047",
+    "B0048",
+    "B0050"
+  ],
+  "diagnostic_batteries": [
+    "B0041",
+    "B0042",
+    "B0044"
+  ],
+  "source_sha256": "503a1208c86d550a4313a833ef5d9ab4a4b4b1f468f5749d34b7db0fef1f5d0c",
+  "versions": {
+    "numpy": "2.2.4",
+    "pandas": "3.0.2",
+    "sklearn": "1.6.1",
+    "xgboost": "3.2.0"
+  },
+  "selected": "XGBoost / snapshot",
+  "results": [
+    {
+      "model": "Ridge Regression / snapshot",
+      "grouped_macro_MAE": 31.18578794148354,
+      "battery_MAE_std": 21.916435112766862,
+      "diagnostic_test_MAE": 23.747118158906392
+    },
+    {
+      "model": "Random Forest / snapshot",
+      "grouped_macro_MAE": 17.881087934212317,
+      "battery_MAE_std": 17.67491198207189,
+      "diagnostic_test_MAE": 8.498888602620461
+    },
+    {
+      "model": "XGBoost / snapshot",
+      "grouped_macro_MAE": 16.227861887132452,
+      "battery_MAE_std": 15.289545193946726,
+      "diagnostic_test_MAE": 6.896390646696091
+    },
+    {
+      "model": "Ridge Regression / history",
+      "grouped_macro_MAE": 35.661256120783165,
+      "battery_MAE_std": 27.076435039490182,
+      "diagnostic_test_MAE": 23.758167672487854
+    },
+    {
+      "model": "Random Forest / history",
+      "grouped_macro_MAE": 18.97489801297061,
+      "battery_MAE_std": 17.468142895176154,
+      "diagnostic_test_MAE": 8.944717104348044
+    },
+    {
+      "model": "XGBoost / history",
+      "grouped_macro_MAE": 16.59406434489694,
+      "battery_MAE_std": 14.83154378618185,
+      "diagnostic_test_MAE": 7.010006958788091
+    }
+  ],
+  "validation_folds": [
+    [
+      "B0007"
+    ],
+    [
+      "B0005"
+    ],
+    [
+      "B0018",
+      "B0047",
+      "B0050"
+    ],
+    [
+      "B0006",
+      "B0046",
+      "B0048"
+    ],
+    [
+      "B0026",
+      "B0040",
+      "B0043",
+      "B0045"
+    ]
+  ],
+  "hyperparameters": {
+    "Ridge Regression": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('ridge', Ridge(alpha=10))])",
+    "Random Forest": "RandomForestRegressor(max_depth=8, min_samples_leaf=5, n_estimators=200,\n                      n_jobs=2, random_state=42)",
+    "XGBoost": "XGBRegressor(base_score=None, booster=None, callbacks=None,\n             colsample_bylevel=None, colsample_bynode=None,\n             colsample_bytree=0.9, device=None, early_stopping_rounds=None,\n             enable_categorical=False, eval_metric=None, feature_types=None,\n             feature_weights=None, gamma=None, grow_policy=None,\n             importance_type=None, interaction_constraints=None,\n             learning_rate=0.04, max_bin=None, max_cat_threshold=None,\n             max_cat_to_onehot=None, max_delta_step=None, max_depth=3,\n             max_leaves=None, min_child_weight=5, missing=nan,\n             monotone_constraints=None, multi_strategy=None, n_estimators=180,\n             n_jobs=2, num_parallel_tree=None, ...)"
+  },
+  "eol_rule": "First discharge with capacity <= 80% of first valid discharge capacity; rows after EOL excluded from fitting; predictions clipped at 0 and set to 0 at/below 80%.",
+  "windows": [
+    5,
+    10,
+    20
+  ],
+  "reproduce": "python scripts/train_history_models.py (requires outputs/validated/evaluation.json from scripts/train_validated_models.py)",
+  "protocol": "Five-fold battery-grouped selection on development batteries. Existing inspected test cells are diagnostic only. A fresh external holdout is still required.",
+  "features": "Past-only windows of 5, 10 and 20 observations; no future trajectory normalization."
+}

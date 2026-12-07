@@ -1,0 +1,13 @@
+# Tested on Python 3.13.13. Core runtime and reproducible training.
+numpy==2.2.4
+pandas==3.0.2
+scikit-learn==1.6.1
+xgboost==3.2.0
+joblib==1.5.3
+streamlit==1.67.0
+plotly==6.8.0
+requests==2.33.1
+fastapi==0.115.6
+pydantic==2.13.4
+uvicorn==0.34.0
+python-multipart==0.0.20

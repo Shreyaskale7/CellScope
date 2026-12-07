@@ -1,0 +1,617 @@
+battery_id,cycle,rul,prediction,model
+B0041,1,5.0,0.0,Ridge Regression / original
+B0041,2,4.0,0.0,Ridge Regression / original
+B0041,3,3.0,0.0,Ridge Regression / original
+B0041,4,2.0,0.0,Ridge Regression / original
+B0041,5,1.0,0.0,Ridge Regression / original
+B0041,6,0.0,0.0,Ridge Regression / original
+B0042,1,41.0,55.03371227385252,Ridge Regression / original
+B0042,2,40.0,54.94836301176001,Ridge Regression / original
+B0042,3,39.0,54.49676173124733,Ridge Regression / original
+B0042,4,38.0,53.844070083867386,Ridge Regression / original
+B0042,5,37.0,53.68987587511455,Ridge Regression / original
+B0042,7,35.0,52.54412236007383,Ridge Regression / original
+B0042,8,34.0,52.05918492016385,Ridge Regression / original
+B0042,9,33.0,51.44437129672431,Ridge Regression / original
+B0042,10,32.0,51.15287573855053,Ridge Regression / original
+B0042,11,31.0,50.55784980787969,Ridge Regression / original
+B0042,12,30.0,50.23948106621263,Ridge Regression / original
+B0042,13,29.0,49.633049051677354,Ridge Regression / original
+B0042,14,28.0,49.18341742934908,Ridge Regression / original
+B0042,15,27.0,48.85326976128723,Ridge Regression / original
+B0042,16,26.0,48.77451344127292,Ridge Regression / original
+B0042,17,25.0,47.87250247991369,Ridge Regression / original
+B0042,18,24.0,47.56805749659125,Ridge Regression / original
+B0042,19,23.0,46.96793645991606,Ridge Regression / original
+B0042,20,22.0,46.573730625681506,Ridge Regression / original
+B0042,21,21.0,47.753130555106836,Ridge Regression / original
+B0042,22,20.0,46.98610258183713,Ridge Regression / original
+B0042,23,19.0,46.60163570945767,Ridge Regression / original
+B0042,24,18.0,45.878852393838685,Ridge Regression / original
+B0042,25,17.0,45.08325145532412,Ridge Regression / original
+B0042,26,16.0,44.567425825315,Ridge Regression / original
+B0042,27,15.0,44.39794312420334,Ridge Regression / original
+B0042,28,14.0,44.24475578965807,Ridge Regression / original
+B0042,29,13.0,43.382020559652034,Ridge Regression / original
+B0042,30,12.0,42.85524660814817,Ridge Regression / original
+B0042,31,11.0,42.364471722215725,Ridge Regression / original
+B0042,32,10.0,42.14299106541378,Ridge Regression / original
+B0042,33,9.0,41.673735074259326,Ridge Regression / original
+B0042,34,8.0,41.08478870318174,Ridge Regression / original
+B0042,35,7.0,40.56174634479677,Ridge Regression / original
+B0042,36,6.0,39.9804118571755,Ridge Regression / original
+B0042,37,5.0,39.755836152360054,Ridge Regression / original
+B0042,38,4.0,39.20840409250189,Ridge Regression / original
+B0042,39,3.0,38.94418765913278,Ridge Regression / original
+B0042,40,2.0,38.324832374357904,Ridge Regression / original
+B0042,41,1.0,37.422620819146445,Ridge Regression / original
+B0042,42,0.0,0.0,Ridge Regression / original
+B0044,1,41.0,53.402872281698365,Ridge Regression / original
+B0044,2,40.0,51.682253795699786,Ridge Regression / original
+B0044,3,39.0,51.15586489634488,Ridge Regression / original
+B0044,4,38.0,50.587943295047026,Ridge Regression / original
+B0044,5,37.0,49.93066665290359,Ridge Regression / original
+B0044,7,35.0,49.07564497990792,Ridge Regression / original
+B0044,8,34.0,48.3433183389709,Ridge Regression / original
+B0044,9,33.0,47.723679674936584,Ridge Regression / original
+B0044,10,32.0,47.15370280219835,Ridge Regression / original
+B0044,11,31.0,46.801720265298854,Ridge Regression / original
+B0044,12,30.0,46.203298482172315,Ridge Regression / original
+B0044,13,29.0,45.57919051436632,Ridge Regression / original
+B0044,14,28.0,44.87470999105939,Ridge Regression / original
+B0044,15,27.0,44.258072398710354,Ridge Regression / original
+B0044,16,26.0,43.8977189262398,Ridge Regression / original
+B0044,17,25.0,43.27806531232648,Ridge Regression / original
+B0044,18,24.0,42.67455099241094,Ridge Regression / original
+B0044,19,23.0,42.072249526964846,Ridge Regression / original
+B0044,20,22.0,41.5625934298242,Ridge Regression / original
+B0044,21,21.0,41.96364317544824,Ridge Regression / original
+B0044,22,20.0,41.46635564557299,Ridge Regression / original
+B0044,23,19.0,40.80583248519902,Ridge Regression / original
+B0044,24,18.0,40.08368100237227,Ridge Regression / original
+B0044,25,17.0,39.55145966260135,Ridge Regression / original
+B0044,26,16.0,38.7487058287471,Ridge Regression / original
+B0044,27,15.0,38.54657113659194,Ridge Regression / original
+B0044,28,14.0,38.104360812745966,Ridge Regression / original
+B0044,29,13.0,37.521545958533444,Ridge Regression / original
+B0044,30,12.0,36.99144794101949,Ridge Regression / original
+B0044,31,11.0,36.21187637381031,Ridge Regression / original
+B0044,32,10.0,35.683596324470614,Ridge Regression / original
+B0044,33,9.0,35.46783422995235,Ridge Regression / original
+B0044,34,8.0,34.87155116848953,Ridge Regression / original
+B0044,35,7.0,34.05980395114546,Ridge Regression / original
+B0044,36,6.0,33.4645647486127,Ridge Regression / original
+B0044,37,5.0,33.20869934596415,Ridge Regression / original
+B0044,38,4.0,32.93971439091403,Ridge Regression / original
+B0044,39,3.0,32.36406246502398,Ridge Regression / original
+B0044,40,2.0,31.74010366963371,Ridge Regression / original
+B0044,41,1.0,31.134379780242302,Ridge Regression / original
+B0044,42,0.0,0.0,Ridge Regression / original
+B0041,1,5.0,30.9669449836528,Random Forest / original
+B0041,2,4.0,31.164387187953874,Random Forest / original
+B0041,3,3.0,31.310584024742816,Random Forest / original
+B0041,4,2.0,31.44755955591662,Random Forest / original
+B0041,5,1.0,31.53900796861504,Random Forest / original
+B0041,6,0.0,0.0,Random Forest / original
+B0042,1,41.0,34.12284665487451,Random Forest / original
+B0042,2,40.0,32.68632884558542,Random Forest / original
+B0042,3,39.0,34.29597165487451,Random Forest / original
+B0042,4,38.0,35.97422586849715,Random Forest / original
+B0042,5,37.0,35.797435741957024,Random Forest / original
+B0042,7,35.0,35.94801418750528,Random Forest / original
+B0042,8,34.0,35.409342054083154,Random Forest / original
+B0042,9,33.0,34.48896113638973,Random Forest / original
+B0042,10,32.0,34.996338322321776,Random Forest / original
+B0042,11,31.0,33.112084159065866,Random Forest / original
+B0042,12,30.0,34.98605670296933,Random Forest / original
+B0042,13,29.0,32.34016882695644,Random Forest / original
+B0042,14,28.0,31.54236937335707,Random Forest / original
+B0042,15,27.0,32.40989906655814,Random Forest / original
+B0042,16,26.0,32.81122664910631,Random Forest / original
+B0042,17,25.0,30.468685477187886,Random Forest / original
+B0042,18,24.0,31.17557438715258,Random Forest / original
+B0042,19,23.0,29.265820777018785,Random Forest / original
+B0042,20,22.0,28.76875792638099,Random Forest / original
+B0042,21,21.0,33.1670877167961,Random Forest / original
+B0042,22,20.0,31.84372486807056,Random Forest / original
+B0042,23,19.0,31.065654662476355,Random Forest / original
+B0042,24,18.0,29.04486114495588,Random Forest / original
+B0042,25,17.0,27.997010189023282,Random Forest / original
+B0042,26,16.0,27.057385050663484,Random Forest / original
+B0042,27,15.0,26.95084508409411,Random Forest / original
+B0042,28,14.0,26.457667999031763,Random Forest / original
+B0042,29,13.0,24.96669789206185,Random Forest / original
+B0042,30,12.0,23.154464496577575,Random Forest / original
+B0042,31,11.0,22.648040387190225,Random Forest / original
+B0042,32,10.0,22.59570318272802,Random Forest / original
+B0042,33,9.0,21.758914091890546,Random Forest / original
+B0042,34,8.0,20.790418891693143,Random Forest / original
+B0042,35,7.0,20.29798142638068,Random Forest / original
+B0042,36,6.0,19.44149168736153,Random Forest / original
+B0042,37,5.0,19.006965449710297,Random Forest / original
+B0042,38,4.0,18.508844343284046,Random Forest / original
+B0042,39,3.0,18.19964960746431,Random Forest / original
+B0042,40,2.0,17.963747409062112,Random Forest / original
+B0042,41,1.0,16.13176123973036,Random Forest / original
+B0042,42,0.0,0.0,Random Forest / original
+B0044,1,41.0,30.128619547895664,Random Forest / original
+B0044,2,40.0,34.519976697515574,Random Forest / original
+B0044,3,39.0,34.32035294626682,Random Forest / original
+B0044,4,38.0,34.21125072210211,Random Forest / original
+B0044,5,37.0,33.92032729830368,Random Forest / original
+B0044,7,35.0,33.41777978209441,Random Forest / original
+B0044,8,34.0,32.83120391596707,Random Forest / original
+B0044,9,33.0,32.001323962587115,Random Forest / original
+B0044,10,32.0,30.878202248516867,Random Forest / original
+B0044,11,31.0,30.355438096002715,Random Forest / original
+B0044,12,30.0,29.608891327927303,Random Forest / original
+B0044,13,29.0,28.73915777675626,Random Forest / original
+B0044,14,28.0,26.914046637012284,Random Forest / original
+B0044,15,27.0,23.76435067518688,Random Forest / original
+B0044,16,26.0,22.84789400032579,Random Forest / original
+B0044,17,25.0,19.739459569560484,Random Forest / original
+B0044,18,24.0,18.415225869437077,Random Forest / original
+B0044,19,23.0,17.4378347100246,Random Forest / original
+B0044,20,22.0,16.628274763509275,Random Forest / original
+B0044,21,21.0,17.613624872086174,Random Forest / original
+B0044,22,20.0,16.60607031593971,Random Forest / original
+B0044,23,19.0,15.86990266781171,Random Forest / original
+B0044,24,18.0,14.614815749397703,Random Forest / original
+B0044,25,17.0,14.091679364948815,Random Forest / original
+B0044,26,16.0,13.138923419659456,Random Forest / original
+B0044,27,15.0,13.267933543930608,Random Forest / original
+B0044,28,14.0,12.74216287546509,Random Forest / original
+B0044,29,13.0,11.573764528632182,Random Forest / original
+B0044,30,12.0,10.849025455877957,Random Forest / original
+B0044,31,11.0,9.815618243379413,Random Forest / original
+B0044,32,10.0,8.309590582594206,Random Forest / original
+B0044,33,9.0,8.133527617781242,Random Forest / original
+B0044,34,8.0,7.8188073866235115,Random Forest / original
+B0044,35,7.0,7.124963486260591,Random Forest / original
+B0044,36,6.0,6.839213336255795,Random Forest / original
+B0044,37,5.0,6.493512960242917,Random Forest / original
+B0044,38,4.0,6.221511836366794,Random Forest / original
+B0044,39,3.0,6.042131572910442,Random Forest / original
+B0044,40,2.0,5.797673149389517,Random Forest / original
+B0044,41,1.0,5.855627099850822,Random Forest / original
+B0044,42,0.0,0.0,Random Forest / original
+B0041,1,5.0,30.211977005004883,XGBoost / original
+B0041,2,4.0,30.33941078186035,XGBoost / original
+B0041,3,3.0,30.562448501586914,XGBoost / original
+B0041,4,2.0,30.562448501586914,XGBoost / original
+B0041,5,1.0,30.77817726135254,XGBoost / original
+B0041,6,0.0,0.0,XGBoost / original
+B0042,1,41.0,23.77398681640625,XGBoost / original
+B0042,2,40.0,15.366351127624512,XGBoost / original
+B0042,3,39.0,26.381454467773438,XGBoost / original
+B0042,4,38.0,30.607023239135742,XGBoost / original
+B0042,5,37.0,30.498075485229492,XGBoost / original
+B0042,7,35.0,33.54133224487305,XGBoost / original
+B0042,8,34.0,31.710912704467773,XGBoost / original
+B0042,9,33.0,33.339874267578125,XGBoost / original
+B0042,10,32.0,33.2559928894043,XGBoost / original
+B0042,11,31.0,33.09437942504883,XGBoost / original
+B0042,12,30.0,33.09437942504883,XGBoost / original
+B0042,13,29.0,32.96803283691406,XGBoost / original
+B0042,14,28.0,32.18251037597656,XGBoost / original
+B0042,15,27.0,32.18251037597656,XGBoost / original
+B0042,16,26.0,30.811948776245117,XGBoost / original
+B0042,17,25.0,30.583669662475586,XGBoost / original
+B0042,18,24.0,30.515729904174805,XGBoost / original
+B0042,19,23.0,30.3880558013916,XGBoost / original
+B0042,20,22.0,29.08386993408203,XGBoost / original
+B0042,21,21.0,31.229766845703125,XGBoost / original
+B0042,22,20.0,29.96090316772461,XGBoost / original
+B0042,23,19.0,28.372072219848633,XGBoost / original
+B0042,24,18.0,27.535736083984375,XGBoost / original
+B0042,25,17.0,25.85477638244629,XGBoost / original
+B0042,26,16.0,24.537931442260742,XGBoost / original
+B0042,27,15.0,26.88471221923828,XGBoost / original
+B0042,28,14.0,26.653860092163086,XGBoost / original
+B0042,29,13.0,23.376386642456055,XGBoost / original
+B0042,30,12.0,22.927568435668945,XGBoost / original
+B0042,31,11.0,21.702795028686523,XGBoost / original
+B0042,32,10.0,21.16663932800293,XGBoost / original
+B0042,33,9.0,20.46851348876953,XGBoost / original
+B0042,34,8.0,18.528017044067383,XGBoost / original
+B0042,35,7.0,17.571550369262695,XGBoost / original
+B0042,36,6.0,16.90616226196289,XGBoost / original
+B0042,37,5.0,16.802621841430664,XGBoost / original
+B0042,38,4.0,16.802621841430664,XGBoost / original
+B0042,39,3.0,18.067874908447266,XGBoost / original
+B0042,40,2.0,14.698639869689941,XGBoost / original
+B0042,41,1.0,12.848997116088867,XGBoost / original
+B0042,42,0.0,0.0,XGBoost / original
+B0044,1,41.0,23.929887771606445,XGBoost / original
+B0044,2,40.0,32.492584228515625,XGBoost / original
+B0044,3,39.0,32.5729866027832,XGBoost / original
+B0044,4,38.0,32.243167877197266,XGBoost / original
+B0044,5,37.0,32.01863479614258,XGBoost / original
+B0044,7,35.0,31.61667251586914,XGBoost / original
+B0044,8,34.0,31.49081802368164,XGBoost / original
+B0044,9,33.0,30.087800979614258,XGBoost / original
+B0044,10,32.0,29.742374420166016,XGBoost / original
+B0044,11,31.0,28.52546501159668,XGBoost / original
+B0044,12,30.0,28.308645248413086,XGBoost / original
+B0044,13,29.0,27.843547821044922,XGBoost / original
+B0044,14,28.0,26.723094940185547,XGBoost / original
+B0044,15,27.0,22.82141876220703,XGBoost / original
+B0044,16,26.0,22.766599655151367,XGBoost / original
+B0044,17,25.0,22.343624114990234,XGBoost / original
+B0044,18,24.0,21.21306037902832,XGBoost / original
+B0044,19,23.0,19.465444564819336,XGBoost / original
+B0044,20,22.0,18.79402732849121,XGBoost / original
+B0044,21,21.0,19.980018615722656,XGBoost / original
+B0044,22,20.0,17.260202407836914,XGBoost / original
+B0044,23,19.0,16.872690200805664,XGBoost / original
+B0044,24,18.0,15.73334789276123,XGBoost / original
+B0044,25,17.0,12.545432090759277,XGBoost / original
+B0044,26,16.0,12.545432090759277,XGBoost / original
+B0044,27,15.0,12.035319328308105,XGBoost / original
+B0044,28,14.0,11.508764266967773,XGBoost / original
+B0044,29,13.0,10.872064590454102,XGBoost / original
+B0044,30,12.0,10.872064590454102,XGBoost / original
+B0044,31,11.0,9.80844497680664,XGBoost / original
+B0044,32,10.0,7.424986839294434,XGBoost / original
+B0044,33,9.0,6.976034164428711,XGBoost / original
+B0044,34,8.0,6.367831230163574,XGBoost / original
+B0044,35,7.0,5.712581634521484,XGBoost / original
+B0044,36,6.0,5.580987453460693,XGBoost / original
+B0044,37,5.0,5.028494834899902,XGBoost / original
+B0044,38,4.0,5.028494834899902,XGBoost / original
+B0044,39,3.0,5.028494834899902,XGBoost / original
+B0044,40,2.0,4.94219970703125,XGBoost / original
+B0044,41,1.0,3.2115468978881836,XGBoost / original
+B0044,42,0.0,0.0,XGBoost / original
+B0041,1,5.0,0.0,Ridge Regression / noise_augmented
+B0041,2,4.0,0.0,Ridge Regression / noise_augmented
+B0041,3,3.0,0.0,Ridge Regression / noise_augmented
+B0041,4,2.0,0.0,Ridge Regression / noise_augmented
+B0041,5,1.0,0.0,Ridge Regression / noise_augmented
+B0041,6,0.0,0.0,Ridge Regression / noise_augmented
+B0042,1,41.0,57.78212161399402,Ridge Regression / noise_augmented
+B0042,2,40.0,57.801439602967704,Ridge Regression / noise_augmented
+B0042,3,39.0,57.367969326064966,Ridge Regression / noise_augmented
+B0042,4,38.0,56.610012039865246,Ridge Regression / noise_augmented
+B0042,5,37.0,56.555198298903434,Ridge Regression / noise_augmented
+B0042,7,35.0,55.21796183630346,Ridge Regression / noise_augmented
+B0042,8,34.0,54.67424587576688,Ridge Regression / noise_augmented
+B0042,9,33.0,53.933093138633595,Ridge Regression / noise_augmented
+B0042,10,32.0,53.68000124520634,Ridge Regression / noise_augmented
+B0042,11,31.0,52.966459514145534,Ridge Regression / noise_augmented
+B0042,12,30.0,52.6736479081134,Ridge Regression / noise_augmented
+B0042,13,29.0,51.94120001888594,Ridge Regression / noise_augmented
+B0042,14,28.0,51.44794454801834,Ridge Regression / noise_augmented
+B0042,15,27.0,51.137984424140924,Ridge Regression / noise_augmented
+B0042,16,26.0,51.214749338848726,Ridge Regression / noise_augmented
+B0042,17,25.0,50.02645975644749,Ridge Regression / noise_augmented
+B0042,18,24.0,49.756761808261565,Ridge Regression / noise_augmented
+B0042,19,23.0,49.03171955857954,Ridge Regression / noise_augmented
+B0042,20,22.0,48.623909445525676,Ridge Regression / noise_augmented
+B0042,21,21.0,50.645702892041534,Ridge Regression / noise_augmented
+B0042,22,20.0,49.663808622746515,Ridge Regression / noise_augmented
+B0042,23,19.0,49.272541984918576,Ridge Regression / noise_augmented
+B0042,24,18.0,48.35794326962291,Ridge Regression / noise_augmented
+B0042,25,17.0,47.330083552458575,Ridge Regression / noise_augmented
+B0042,26,16.0,46.734831011252965,Ridge Regression / noise_augmented
+B0042,27,15.0,46.67596560034817,Ridge Regression / noise_augmented
+B0042,28,14.0,46.6426753156766,Ridge Regression / noise_augmented
+B0042,29,13.0,45.509614917155304,Ridge Regression / noise_augmented
+B0042,30,12.0,44.89709121682331,Ridge Regression / noise_augmented
+B0042,31,11.0,44.34030070201337,Ridge Regression / noise_augmented
+B0042,32,10.0,44.2013756094309,Ridge Regression / noise_augmented
+B0042,33,9.0,43.67797916995177,Ridge Regression / noise_augmented
+B0042,34,8.0,42.9686711496734,Ridge Regression / noise_augmented
+B0042,35,7.0,42.3615885657155,Ridge Regression / noise_augmented
+B0042,36,6.0,41.66386066297092,Ridge Regression / noise_augmented
+B0042,37,5.0,41.52043128895559,Ridge Regression / noise_augmented
+B0042,38,4.0,40.875302953872556,Ridge Regression / noise_augmented
+B0042,39,3.0,40.6704086781046,Ridge Regression / noise_augmented
+B0042,40,2.0,39.91336969312033,Ridge Regression / noise_augmented
+B0042,41,1.0,38.716285597470765,Ridge Regression / noise_augmented
+B0042,42,0.0,0.0,Ridge Regression / noise_augmented
+B0044,1,41.0,56.282090276467,Ridge Regression / noise_augmented
+B0044,2,40.0,54.304986417901546,Ridge Regression / noise_augmented
+B0044,3,39.0,53.53392886962823,Ridge Regression / noise_augmented
+B0044,4,38.0,52.79687319894671,Ridge Regression / noise_augmented
+B0044,5,37.0,51.95644062752837,Ridge Regression / noise_augmented
+B0044,7,35.0,50.98138392746511,Ridge Regression / noise_augmented
+B0044,8,34.0,50.04817755138319,Ridge Regression / noise_augmented
+B0044,9,33.0,49.28435032492516,Ridge Regression / noise_augmented
+B0044,10,32.0,48.596695873257225,Ridge Regression / noise_augmented
+B0044,11,31.0,48.24144320759927,Ridge Regression / noise_augmented
+B0044,12,30.0,47.51336466664709,Ridge Regression / noise_augmented
+B0044,13,29.0,46.7463826584671,Ridge Regression / noise_augmented
+B0044,14,28.0,45.85654530168951,Ridge Regression / noise_augmented
+B0044,15,27.0,45.10098473120272,Ridge Regression / noise_augmented
+B0044,16,26.0,44.73879555722572,Ridge Regression / noise_augmented
+B0044,17,25.0,43.979306633845155,Ridge Regression / noise_augmented
+B0044,18,24.0,43.24465540120072,Ridge Regression / noise_augmented
+B0044,19,23.0,42.51193246849057,Ridge Regression / noise_augmented
+B0044,20,22.0,41.9220173179449,Ridge Regression / noise_augmented
+B0044,21,21.0,42.736740124518576,Ridge Regression / noise_augmented
+B0044,22,20.0,42.167415963196454,Ridge Regression / noise_augmented
+B0044,23,19.0,41.34616693208331,Ridge Regression / noise_augmented
+B0044,24,18.0,40.42951868837145,Ridge Regression / noise_augmented
+B0044,25,17.0,39.806226139947725,Ridge Regression / noise_augmented
+B0044,26,16.0,38.76456831279092,Ridge Regression / noise_augmented
+B0044,27,15.0,38.65198071347943,Ridge Regression / noise_augmented
+B0044,28,14.0,38.16824241292577,Ridge Regression / noise_augmented
+B0044,29,13.0,37.46690591057156,Ridge Regression / noise_augmented
+B0044,30,12.0,36.84721760990065,Ridge Regression / noise_augmented
+B0044,31,11.0,35.84093263792679,Ridge Regression / noise_augmented
+B0044,32,10.0,35.22400459433329,Ridge Regression / noise_augmented
+B0044,33,9.0,35.09175647622638,Ridge Regression / noise_augmented
+B0044,34,8.0,34.369553315905506,Ridge Regression / noise_augmented
+B0044,35,7.0,33.312997998691124,Ridge Regression / noise_augmented
+B0044,36,6.0,32.5922671677263,Ridge Regression / noise_augmented
+B0044,37,5.0,32.39835420355403,Ridge Regression / noise_augmented
+B0044,38,4.0,32.18428840075498,Ridge Regression / noise_augmented
+B0044,39,3.0,31.494138665198456,Ridge Regression / noise_augmented
+B0044,40,2.0,30.728933236858957,Ridge Regression / noise_augmented
+B0044,41,1.0,29.99201511302015,Ridge Regression / noise_augmented
+B0044,42,0.0,0.0,Ridge Regression / noise_augmented
+B0041,1,5.0,30.1312347791098,Random Forest / noise_augmented
+B0041,2,4.0,30.277282926734237,Random Forest / noise_augmented
+B0041,3,3.0,30.087365233316532,Random Forest / noise_augmented
+B0041,4,2.0,29.48645121677751,Random Forest / noise_augmented
+B0041,5,1.0,29.024213201524784,Random Forest / noise_augmented
+B0041,6,0.0,0.0,Random Forest / noise_augmented
+B0042,1,41.0,40.60926821953836,Random Forest / noise_augmented
+B0042,2,40.0,39.95070161947176,Random Forest / noise_augmented
+B0042,3,39.0,40.256705892976036,Random Forest / noise_augmented
+B0042,4,38.0,41.83090505532755,Random Forest / noise_augmented
+B0042,5,37.0,40.36920271197244,Random Forest / noise_augmented
+B0042,7,35.0,40.845501118711994,Random Forest / noise_augmented
+B0042,8,34.0,40.083548986872955,Random Forest / noise_augmented
+B0042,9,33.0,38.751351358451075,Random Forest / noise_augmented
+B0042,10,32.0,39.32888873741029,Random Forest / noise_augmented
+B0042,11,31.0,36.6331749640783,Random Forest / noise_augmented
+B0042,12,30.0,37.386394340290316,Random Forest / noise_augmented
+B0042,13,29.0,36.09925130293551,Random Forest / noise_augmented
+B0042,14,28.0,35.70018403371502,Random Forest / noise_augmented
+B0042,15,27.0,35.98207238651778,Random Forest / noise_augmented
+B0042,16,26.0,35.58367307506748,Random Forest / noise_augmented
+B0042,17,25.0,33.43944696679918,Random Forest / noise_augmented
+B0042,18,24.0,33.6514728102415,Random Forest / noise_augmented
+B0042,19,23.0,31.959970768725974,Random Forest / noise_augmented
+B0042,20,22.0,31.50066826412987,Random Forest / noise_augmented
+B0042,21,21.0,31.92251204271651,Random Forest / noise_augmented
+B0042,22,20.0,32.56963534570292,Random Forest / noise_augmented
+B0042,23,19.0,31.67966723146843,Random Forest / noise_augmented
+B0042,24,18.0,29.940287783561303,Random Forest / noise_augmented
+B0042,25,17.0,29.667829449911196,Random Forest / noise_augmented
+B0042,26,16.0,27.98838461070022,Random Forest / noise_augmented
+B0042,27,15.0,25.384584150206333,Random Forest / noise_augmented
+B0042,28,14.0,23.838401508891128,Random Forest / noise_augmented
+B0042,29,13.0,20.693335542386485,Random Forest / noise_augmented
+B0042,30,12.0,18.28081742486344,Random Forest / noise_augmented
+B0042,31,11.0,17.573008099796137,Random Forest / noise_augmented
+B0042,32,10.0,17.336180096074713,Random Forest / noise_augmented
+B0042,33,9.0,16.709064647075948,Random Forest / noise_augmented
+B0042,34,8.0,16.16624223176516,Random Forest / noise_augmented
+B0042,35,7.0,15.922971915369844,Random Forest / noise_augmented
+B0042,36,6.0,15.658908020621265,Random Forest / noise_augmented
+B0042,37,5.0,15.394877356179217,Random Forest / noise_augmented
+B0042,38,4.0,15.226343898104162,Random Forest / noise_augmented
+B0042,39,3.0,15.167632346497875,Random Forest / noise_augmented
+B0042,40,2.0,15.180770333510864,Random Forest / noise_augmented
+B0042,41,1.0,17.0657960117522,Random Forest / noise_augmented
+B0042,42,0.0,0.0,Random Forest / noise_augmented
+B0044,1,41.0,35.78524653939596,Random Forest / noise_augmented
+B0044,2,40.0,37.54276846933729,Random Forest / noise_augmented
+B0044,3,39.0,37.428875778694604,Random Forest / noise_augmented
+B0044,4,38.0,37.1098346670285,Random Forest / noise_augmented
+B0044,5,37.0,35.68391736204259,Random Forest / noise_augmented
+B0044,7,35.0,34.067449978787224,Random Forest / noise_augmented
+B0044,8,34.0,32.996307523382875,Random Forest / noise_augmented
+B0044,9,33.0,32.29345505406429,Random Forest / noise_augmented
+B0044,10,32.0,31.544903248516135,Random Forest / noise_augmented
+B0044,11,31.0,31.056404467577057,Random Forest / noise_augmented
+B0044,12,30.0,30.251379169571596,Random Forest / noise_augmented
+B0044,13,29.0,29.634876839793527,Random Forest / noise_augmented
+B0044,14,28.0,27.70224130391896,Random Forest / noise_augmented
+B0044,15,27.0,22.279143105646757,Random Forest / noise_augmented
+B0044,16,26.0,21.132581710358977,Random Forest / noise_augmented
+B0044,17,25.0,18.697112424093007,Random Forest / noise_augmented
+B0044,18,24.0,16.62740992003263,Random Forest / noise_augmented
+B0044,19,23.0,15.249921567974605,Random Forest / noise_augmented
+B0044,20,22.0,14.348356947282944,Random Forest / noise_augmented
+B0044,21,21.0,16.08318714282294,Random Forest / noise_augmented
+B0044,22,20.0,15.341595728291793,Random Forest / noise_augmented
+B0044,23,19.0,13.931300108832636,Random Forest / noise_augmented
+B0044,24,18.0,12.872073169232701,Random Forest / noise_augmented
+B0044,25,17.0,12.092106346841156,Random Forest / noise_augmented
+B0044,26,16.0,11.49671365983943,Random Forest / noise_augmented
+B0044,27,15.0,11.37332262543524,Random Forest / noise_augmented
+B0044,28,14.0,10.966995793752439,Random Forest / noise_augmented
+B0044,29,13.0,10.329435077104897,Random Forest / noise_augmented
+B0044,30,12.0,9.592560165106432,Random Forest / noise_augmented
+B0044,31,11.0,8.91117938130861,Random Forest / noise_augmented
+B0044,32,10.0,8.577549457892717,Random Forest / noise_augmented
+B0044,33,9.0,8.293702417639652,Random Forest / noise_augmented
+B0044,34,8.0,8.027195157455054,Random Forest / noise_augmented
+B0044,35,7.0,7.873614167915199,Random Forest / noise_augmented
+B0044,36,6.0,7.351154363759531,Random Forest / noise_augmented
+B0044,37,5.0,7.0076434195685655,Random Forest / noise_augmented
+B0044,38,4.0,6.682999454893165,Random Forest / noise_augmented
+B0044,39,3.0,6.265144271221134,Random Forest / noise_augmented
+B0044,40,2.0,6.327011595782538,Random Forest / noise_augmented
+B0044,41,1.0,6.37803962252917,Random Forest / noise_augmented
+B0044,42,0.0,0.0,Random Forest / noise_augmented
+B0041,1,5.0,25.27111053466797,XGBoost / noise_augmented
+B0041,2,4.0,24.764448165893555,XGBoost / noise_augmented
+B0041,3,3.0,24.764448165893555,XGBoost / noise_augmented
+B0041,4,2.0,25.756601333618164,XGBoost / noise_augmented
+B0041,5,1.0,25.756601333618164,XGBoost / noise_augmented
+B0041,6,0.0,0.0,XGBoost / noise_augmented
+B0042,1,41.0,26.806838989257812,XGBoost / noise_augmented
+B0042,2,40.0,22.759777069091797,XGBoost / noise_augmented
+B0042,3,39.0,28.760086059570312,XGBoost / noise_augmented
+B0042,4,38.0,31.31924057006836,XGBoost / noise_augmented
+B0042,5,37.0,31.177560806274414,XGBoost / noise_augmented
+B0042,7,35.0,33.21700668334961,XGBoost / noise_augmented
+B0042,8,34.0,33.21700668334961,XGBoost / noise_augmented
+B0042,9,33.0,34.7525634765625,XGBoost / noise_augmented
+B0042,10,32.0,34.7525634765625,XGBoost / noise_augmented
+B0042,11,31.0,34.67042541503906,XGBoost / noise_augmented
+B0042,12,30.0,34.515140533447266,XGBoost / noise_augmented
+B0042,13,29.0,34.294952392578125,XGBoost / noise_augmented
+B0042,14,28.0,33.94438552856445,XGBoost / noise_augmented
+B0042,15,27.0,32.99581527709961,XGBoost / noise_augmented
+B0042,16,26.0,32.17940139770508,XGBoost / noise_augmented
+B0042,17,25.0,30.276281356811523,XGBoost / noise_augmented
+B0042,18,24.0,29.803707122802734,XGBoost / noise_augmented
+B0042,19,23.0,29.803707122802734,XGBoost / noise_augmented
+B0042,20,22.0,28.5048770904541,XGBoost / noise_augmented
+B0042,21,21.0,28.762298583984375,XGBoost / noise_augmented
+B0042,22,20.0,30.0579891204834,XGBoost / noise_augmented
+B0042,23,19.0,28.082359313964844,XGBoost / noise_augmented
+B0042,24,18.0,27.087066650390625,XGBoost / noise_augmented
+B0042,25,17.0,26.72524642944336,XGBoost / noise_augmented
+B0042,26,16.0,25.359243392944336,XGBoost / noise_augmented
+B0042,27,15.0,25.140724182128906,XGBoost / noise_augmented
+B0042,28,14.0,24.666576385498047,XGBoost / noise_augmented
+B0042,29,13.0,23.135751724243164,XGBoost / noise_augmented
+B0042,30,12.0,22.46305274963379,XGBoost / noise_augmented
+B0042,31,11.0,21.304916381835938,XGBoost / noise_augmented
+B0042,32,10.0,21.12952995300293,XGBoost / noise_augmented
+B0042,33,9.0,19.897747039794922,XGBoost / noise_augmented
+B0042,34,8.0,16.220487594604492,XGBoost / noise_augmented
+B0042,35,7.0,16.048887252807617,XGBoost / noise_augmented
+B0042,36,6.0,15.143769264221191,XGBoost / noise_augmented
+B0042,37,5.0,14.347064018249512,XGBoost / noise_augmented
+B0042,38,4.0,12.889159202575684,XGBoost / noise_augmented
+B0042,39,3.0,12.889159202575684,XGBoost / noise_augmented
+B0042,40,2.0,12.889159202575684,XGBoost / noise_augmented
+B0042,41,1.0,10.460251808166504,XGBoost / noise_augmented
+B0042,42,0.0,0.0,XGBoost / noise_augmented
+B0044,1,41.0,27.231708526611328,XGBoost / noise_augmented
+B0044,2,40.0,32.895484924316406,XGBoost / noise_augmented
+B0044,3,39.0,32.35361099243164,XGBoost / noise_augmented
+B0044,4,38.0,32.35361099243164,XGBoost / noise_augmented
+B0044,5,37.0,32.35361099243164,XGBoost / noise_augmented
+B0044,7,35.0,32.191593170166016,XGBoost / noise_augmented
+B0044,8,34.0,31.883625030517578,XGBoost / noise_augmented
+B0044,9,33.0,30.981870651245117,XGBoost / noise_augmented
+B0044,10,32.0,30.73847770690918,XGBoost / noise_augmented
+B0044,11,31.0,30.5887451171875,XGBoost / noise_augmented
+B0044,12,30.0,29.24169158935547,XGBoost / noise_augmented
+B0044,13,29.0,28.683229446411133,XGBoost / noise_augmented
+B0044,14,28.0,25.400238037109375,XGBoost / noise_augmented
+B0044,15,27.0,23.26751708984375,XGBoost / noise_augmented
+B0044,16,26.0,22.54621696472168,XGBoost / noise_augmented
+B0044,17,25.0,22.13939666748047,XGBoost / noise_augmented
+B0044,18,24.0,20.397424697875977,XGBoost / noise_augmented
+B0044,19,23.0,19.979066848754883,XGBoost / noise_augmented
+B0044,20,22.0,19.270254135131836,XGBoost / noise_augmented
+B0044,21,21.0,17.960447311401367,XGBoost / noise_augmented
+B0044,22,20.0,17.960447311401367,XGBoost / noise_augmented
+B0044,23,19.0,17.542089462280273,XGBoost / noise_augmented
+B0044,24,18.0,16.02945327758789,XGBoost / noise_augmented
+B0044,25,17.0,13.606584548950195,XGBoost / noise_augmented
+B0044,26,16.0,11.384960174560547,XGBoost / noise_augmented
+B0044,27,15.0,11.384960174560547,XGBoost / noise_augmented
+B0044,28,14.0,10.910812377929688,XGBoost / noise_augmented
+B0044,29,13.0,10.445150375366211,XGBoost / noise_augmented
+B0044,30,12.0,9.982617378234863,XGBoost / noise_augmented
+B0044,31,11.0,7.718607425689697,XGBoost / noise_augmented
+B0044,32,10.0,7.718607425689697,XGBoost / noise_augmented
+B0044,33,9.0,7.146434783935547,XGBoost / noise_augmented
+B0044,34,8.0,6.844235420227051,XGBoost / noise_augmented
+B0044,35,7.0,5.989262580871582,XGBoost / noise_augmented
+B0044,36,6.0,5.624273300170898,XGBoost / noise_augmented
+B0044,37,5.0,4.50524377822876,XGBoost / noise_augmented
+B0044,38,4.0,3.9144864082336426,XGBoost / noise_augmented
+B0044,39,3.0,3.846560001373291,XGBoost / noise_augmented
+B0044,40,2.0,3.765707492828369,XGBoost / noise_augmented
+B0044,41,1.0,2.9710769653320312,XGBoost / noise_augmented
+B0044,42,0.0,0.0,XGBoost / noise_augmented
+B0041,1,5.0,1000.0,Linear degradation / analytic
+B0041,2,4.0,1000.0,Linear degradation / analytic
+B0041,3,3.0,1000.0,Linear degradation / analytic
+B0041,4,2.0,1000.0,Linear degradation / analytic
+B0041,5,1.0,1000.0,Linear degradation / analytic
+B0041,6,0.0,0.0,Linear degradation / analytic
+B0042,1,41.0,1000.0,Linear degradation / analytic
+B0042,2,40.0,1000.0,Linear degradation / analytic
+B0042,3,39.0,1000.0,Linear degradation / analytic
+B0042,4,38.0,120.95284176605573,Linear degradation / analytic
+B0042,5,37.0,207.48833253326603,Linear degradation / analytic
+B0042,7,35.0,97.49978997939795,Linear degradation / analytic
+B0042,8,34.0,89.55680435913484,Linear degradation / analytic
+B0042,9,33.0,76.13483716830184,Linear degradation / analytic
+B0042,10,32.0,83.04479515319832,Linear degradation / analytic
+B0042,11,31.0,73.84512496715767,Linear degradation / analytic
+B0042,12,30.0,78.0181916012079,Linear degradation / analytic
+B0042,13,29.0,70.27689832307398,Linear degradation / analytic
+B0042,14,28.0,69.09726735535978,Linear degradation / analytic
+B0042,15,27.0,71.70896918483933,Linear degradation / analytic
+B0042,16,26.0,83.36599682316196,Linear degradation / analytic
+B0042,17,25.0,66.70376026325353,Linear degradation / analytic
+B0042,18,24.0,69.38275152975177,Linear degradation / analytic
+B0042,19,23.0,64.26722603777206,Linear degradation / analytic
+B0042,20,22.0,64.40805562366855,Linear degradation / analytic
+B0042,21,21.0,125.83721127159234,Linear degradation / analytic
+B0042,22,20.0,102.77286621569235,Linear degradation / analytic
+B0042,23,19.0,101.61833984659805,Linear degradation / analytic
+B0042,24,18.0,87.71293060301608,Linear degradation / analytic
+B0042,25,17.0,75.10127264277425,Linear degradation / analytic
+B0042,26,16.0,71.57820004369779,Linear degradation / analytic
+B0042,27,15.0,76.5559792183076,Linear degradation / analytic
+B0042,28,14.0,82.2546733396791,Linear degradation / analytic
+B0042,29,13.0,69.93875592362245,Linear degradation / analytic
+B0042,30,12.0,66.61917129918137,Linear degradation / analytic
+B0042,31,11.0,64.22337177286215,Linear degradation / analytic
+B0042,32,10.0,66.99702849576354,Linear degradation / analytic
+B0042,33,9.0,64.94900092788149,Linear degradation / analytic
+B0042,34,8.0,60.89875286593733,Linear degradation / analytic
+B0042,35,7.0,58.23685354492962,Linear degradation / analytic
+B0042,36,6.0,54.85531977151923,Linear degradation / analytic
+B0042,37,5.0,56.869534948678094,Linear degradation / analytic
+B0042,38,4.0,54.04797103264235,Linear degradation / analytic
+B0042,39,3.0,55.359528811795656,Linear degradation / analytic
+B0042,40,2.0,51.62036381528341,Linear degradation / analytic
+B0042,41,1.0,44.783393467709,Linear degradation / analytic
+B0042,42,0.0,0.0,Linear degradation / analytic
+B0044,1,41.0,1000.0,Linear degradation / analytic
+B0044,2,40.0,13.016475579099996,Linear degradation / analytic
+B0044,3,39.0,18.365911572749763,Linear degradation / analytic
+B0044,4,38.0,21.495078677471117,Linear degradation / analytic
+B0044,5,37.0,22.527346529763193,Linear degradation / analytic
+B0044,7,35.0,27.87244872323588,Linear degradation / analytic
+B0044,8,34.0,26.465652134086824,Linear degradation / analytic
+B0044,9,33.0,26.19092763594857,Linear degradation / analytic
+B0044,10,32.0,26.221755209549684,Linear degradation / analytic
+B0044,11,31.0,28.04673701229339,Linear degradation / analytic
+B0044,12,30.0,27.451467391913685,Linear degradation / analytic
+B0044,13,29.0,26.58794945000915,Linear degradation / analytic
+B0044,14,28.0,25.106972605137457,Linear degradation / analytic
+B0044,15,27.0,24.297561954000777,Linear degradation / analytic
+B0044,16,26.0,25.203865051705215,Linear degradation / analytic
+B0044,17,25.0,24.23411606361654,Linear degradation / analytic
+B0044,18,24.0,23.36276160829989,Linear degradation / analytic
+B0044,19,23.0,22.485406491751135,Linear degradation / analytic
+B0044,20,22.0,22.134777992078895,Linear degradation / analytic
+B0044,21,21.0,27.74894577126128,Linear degradation / analytic
+B0044,22,20.0,27.24844336411792,Linear degradation / analytic
+B0044,23,19.0,25.57176551909883,Linear degradation / analytic
+B0044,24,18.0,23.580143309929976,Linear degradation / analytic
+B0044,25,17.0,22.830966034106556,Linear degradation / analytic
+B0044,26,16.0,20.523070511274252,Linear degradation / analytic
+B0044,27,15.0,21.625385555101552,Linear degradation / analytic
+B0044,28,14.0,21.332198046262874,Linear degradation / analytic
+B0044,29,13.0,20.21810207350147,Linear degradation / analytic
+B0044,30,12.0,19.39423181177012,Linear degradation / analytic
+B0044,31,11.0,17.28723012063227,Linear degradation / analytic
+B0044,32,10.0,16.48389785745945,Linear degradation / analytic
+B0044,33,9.0,17.197696884619532,Linear degradation / analytic
+B0044,34,8.0,16.00539557899891,Linear degradation / analytic
+B0044,35,7.0,13.837628066323127,Linear degradation / analytic
+B0044,36,6.0,12.70769880708185,Linear degradation / analytic
+B0044,37,5.0,13.055366796321163,Linear degradation / analytic
+B0044,38,4.0,13.34289351247059,Linear degradation / analytic
+B0044,39,3.0,12.22876381663708,Linear degradation / analytic
+B0044,40,2.0,10.913768441824459,Linear degradation / analytic
+B0044,41,1.0,9.693168787766544,Linear degradation / analytic
+B0044,42,0.0,0.0,Linear degradation / analytic

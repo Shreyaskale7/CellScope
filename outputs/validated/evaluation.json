@@ -1,0 +1,266 @@
+{
+  "schema_version": 3,
+  "seed": 42,
+  "created_utc": "2026-12-07T11:39:10.210023+00:00",
+  "source_sha256": "503a1208c86d550a4313a833ef5d9ab4a4b4b1f468f5749d34b7db0fef1f5d0c",
+  "split": {
+    "test": [
+      "B0041",
+      "B0042",
+      "B0044"
+    ],
+    "validation": [
+      "B0005",
+      "B0018",
+      "B0046"
+    ],
+    "train": [
+      "B0006",
+      "B0007",
+      "B0026",
+      "B0040",
+      "B0043",
+      "B0045",
+      "B0047",
+      "B0048",
+      "B0050"
+    ]
+  },
+  "selected_model": "Ridge Regression / noise_augmented",
+  "selection_rule": "Minimum validation MAE; test batteries never fitted or used for selection.",
+  "source_rows": 2750,
+  "source_batteries": 34,
+  "eligible_rows": 608,
+  "observed_eol_batteries": 15,
+  "censored_batteries": [
+    "B0025",
+    "B0027",
+    "B0028",
+    "B0029",
+    "B0030",
+    "B0031",
+    "B0032",
+    "B0033",
+    "B0034",
+    "B0036",
+    "B0038",
+    "B0039",
+    "B0049",
+    "B0051",
+    "B0052",
+    "B0053",
+    "B0054",
+    "B0055",
+    "B0056"
+  ],
+  "partition_rows": {
+    "test": 88,
+    "validation": 194,
+    "train": 326
+  },
+  "results": [
+    {
+      "model": "Ridge Regression",
+      "variant": "original",
+      "validation_MAE": 12.443031695330943,
+      "MAE": 21.35044820491353,
+      "RMSE": 23.12768443632681,
+      "R2": -2.4604299140107764,
+      "samples": 88
+    },
+    {
+      "model": "Random Forest",
+      "variant": "original",
+      "validation_MAE": 11.502707705789831,
+      "MAE": 6.801971216949423,
+      "RMSE": 9.761719712261577,
+      "R2": 0.3835208130554618,
+      "samples": 88
+    },
+    {
+      "model": "XGBoost",
+      "variant": "original",
+      "validation_MAE": 15.30144385517258,
+      "MAE": 6.978609090501612,
+      "RMSE": 9.830711897497412,
+      "R2": 0.37477593028374034,
+      "samples": 88
+    },
+    {
+      "model": "Ridge Regression",
+      "variant": "noise_augmented",
+      "validation_MAE": 10.967120923655434,
+      "MAE": 22.628832856622658,
+      "RMSE": 24.376020457779987,
+      "R2": -2.8440706685256174,
+      "samples": 88
+    },
+    {
+      "model": "Random Forest",
+      "variant": "noise_augmented",
+      "validation_MAE": 16.937207291508578,
+      "MAE": 6.690005184036817,
+      "RMSE": 9.195180584645827,
+      "R2": 0.45300132136855986,
+      "samples": 88
+    },
+    {
+      "model": "XGBoost",
+      "variant": "noise_augmented",
+      "validation_MAE": 24.55916760569995,
+      "MAE": 6.189400564540517,
+      "RMSE": 8.288043559628072,
+      "R2": 0.5556043475959047,
+      "samples": 88
+    },
+    {
+      "model": "Linear degradation",
+      "variant": "analytic",
+      "validation_MAE": 56.25661156090334,
+      "MAE": 128.0864916760883,
+      "RMSE": 316.3187080321827,
+      "R2": -646.314757121757,
+      "samples": 88
+    }
+  ],
+  "per_battery": [
+    {
+      "battery_id": "B0041",
+      "MAE": 2.5,
+      "RMSE": 3.0276503540974917,
+      "R2": -2.142857142857143,
+      "samples": 6
+    },
+    {
+      "battery_id": "B0042",
+      "MAE": 27.41665150617066,
+      "RMSE": 28.476511493426862,
+      "R2": -4.611949687896634,
+      "samples": 41
+    },
+    {
+      "battery_id": "B0044",
+      "MAE": 20.786697064141393,
+      "RMSE": 21.519346301652007,
+      "R2": -2.20478092995456,
+      "samples": 41
+    }
+  ],
+  "group_cv": [
+    {
+      "fold": 1,
+      "test_batteries": [
+        "B0007"
+      ],
+      "MAE": 47.99601328012444,
+      "RMSE": 53.38357054856525,
+      "R2": -1.2242385205960145,
+      "samples": 124
+    },
+    {
+      "fold": 2,
+      "test_batteries": [
+        "B0006"
+      ],
+      "MAE": 57.77293671154585,
+      "RMSE": 58.67783342719099,
+      "R2": -10.10673592164249,
+      "samples": 61
+    },
+    {
+      "fold": 3,
+      "test_batteries": [
+        "B0040"
+      ],
+      "MAE": 17.54323778981748,
+      "RMSE": 22.53385858151589,
+      "R2": -1.8809916741659984,
+      "samples": 46
+    },
+    {
+      "fold": 4,
+      "test_batteries": [
+        "B0043",
+        "B0050"
+      ],
+      "MAE": 9.577116613802703,
+      "RMSE": 12.741306001056705,
+      "R2": -0.009427716736998937,
+      "samples": 46
+    },
+    {
+      "fold": 5,
+      "test_batteries": [
+        "B0026",
+        "B0045",
+        "B0047",
+        "B0048"
+      ],
+      "MAE": 12.372596876961845,
+      "RMSE": 30.66409032572467,
+      "R2": -23.951676963368556,
+      "samples": 49
+    }
+  ],
+  "permutation_importance": [
+    {
+      "feature": "cycle",
+      "MAE_increase": 4.342299800836126,
+      "std": 0.22004545450898924
+    },
+    {
+      "feature": "capacity",
+      "MAE_increase": 7.670213285765792,
+      "std": 0.2829495357180113
+    },
+    {
+      "feature": "initial_capacity",
+      "MAE_increase": -0.09141595314577433,
+      "std": 0.06989276148176438
+    },
+    {
+      "feature": "temperature",
+      "MAE_increase": 3.451214686394478,
+      "std": 0.31179320954503636
+    },
+    {
+      "feature": "capacity_ratio",
+      "MAE_increase": -1.9043135035646974,
+      "std": 0.28374972036869045
+    },
+    {
+      "feature": "capacity_fade",
+      "MAE_increase": 7.2273945125761285,
+      "std": 0.25793728278507944
+    },
+    {
+      "feature": "fade_per_cycle",
+      "MAE_increase": 0.01605245632281682,
+      "std": 0.005397230403978464
+    }
+  ],
+  "validation_absolute_error_p90": 23.819621530398148,
+  "exploratory_estimated_label_metrics": {
+    "MAE": 78.42744025350963,
+    "RMSE": 93.22149932859277,
+    "R2": -2.9994088419241325,
+    "samples": 283
+  },
+  "versions": {
+    "python": "3.13.13",
+    "numpy": "2.2.4",
+    "pandas": "3.0.2",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.2.0"
+  },
+  "limitations": [
+    "Small number of independent batteries; cycle rows are correlated.",
+    "Source trajectories include very low initial capacities and abrupt recoveries. A threshold crossing may reflect operating conditions rather than irreversible aging; investigate source profiles before stronger scientific claims.",
+    "Only observed-EOL batteries contribute to training and primary evaluation; this introduces selection bias.",
+    "Censored battery labels are extrapolated and reported separately, never as ground truth.",
+    "Measurement-noise augmentation is an illustrative assumption, not a validated physical aging model.",
+    "Validation error spread is descriptive, not a calibrated prediction interval.",
+    "Correlated features affect permutation importance; association is not causation.",
+    "No validation on commercial EV packs or other battery chemistries."
+  ]
+}

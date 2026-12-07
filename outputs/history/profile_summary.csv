@@ -1,0 +1,35 @@
+battery_id,discharges,load_currents_a,capacity_mismatch,load_regime_changes,early_terminations,eol_observed,eol_on_flagged_cycle
+B0005,168,2.0,0,0,0,True,False
+B0006,168,2.0,0,0,0,True,False
+B0007,168,2.0,0,0,0,True,False
+B0018,132,2.0,0,0,0,True,False
+B0025,28,4.0,0,0,0,False,False
+B0026,28,4.0,0,0,5,True,False
+B0027,28,4.0,0,0,0,False,False
+B0028,28,2.0,0,0,0,False,False
+B0029,40,4.0,0,0,0,False,False
+B0030,40,4.0,0,0,0,False,False
+B0031,40,4.0,0,0,0,False,False
+B0032,40,4.0,0,0,0,False,False
+B0033,197,4.0,188,0,0,False,False
+B0034,197,4.0,197,0,0,False,False
+B0036,197,2.0,0,0,0,False,False
+B0038,47,"1.0, 2.0, 4.0",14,20,0,False,False
+B0039,47,"1.0, 2.0, 4.0",12,20,0,False,False
+B0040,47,"1.0, 2.0, 4.0",0,20,0,True,True
+B0041,67,"1.0, 4.0",67,25,0,True,True
+B0042,111,"1.0, 2.0, 4.0",52,71,0,True,True
+B0043,111,"1.0, 2.0, 4.0",46,71,0,True,True
+B0044,111,"1.0, 2.0, 4.0",46,71,0,True,True
+B0045,70,1.0,70,0,0,True,True
+B0046,69,1.0,57,0,0,True,True
+B0047,69,1.0,0,0,0,True,False
+B0048,69,1.0,0,0,0,True,False
+B0049,24,2.0,24,0,0,False,False
+B0050,20,2.0,18,0,0,True,True
+B0051,24,2.0,21,0,0,False,False
+B0052,4,2.0,0,0,0,False,False
+B0053,55,2.0,55,0,0,False,False
+B0054,102,2.0,102,0,0,False,False
+B0055,102,2.0,77,0,0,False,False
+B0056,102,2.0,0,0,0,False,False

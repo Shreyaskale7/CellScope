@@ -1,0 +1,566 @@
+{
+  "schema_version": 4,
+  "seed": 42,
+  "created_utc": "2026-12-07T14:10:34.779776+00:00",
+  "source_sha256": "503a1208c86d550a4313a833ef5d9ab4a4b4b1f468f5749d34b7db0fef1f5d0c",
+  "selected_model": "XGBoost / snapshot + curve",
+  "live_model": "Random Forest / snapshot + load",
+  "selection_rule": "Grouped 4-fold CV mean per-battery MAE on all evaluated batteries; headline metrics come from nested leave-one-battery-out CV that repeats this selection without the held-out battery.",
+  "headline": {
+    "all": {
+      "macro_MAE": 16.180115104185752,
+      "MAE": 25.299451733324485,
+      "RMSE": 33.57133979836283,
+      "R2": 0.3183779213845771,
+      "samples": 849
+    },
+    "live": {
+      "macro_MAE": 19.944471625573552,
+      "MAE": 29.570679012957967,
+      "RMSE": 38.0342986857886,
+      "R2": 0.12510259766105802,
+      "samples": 849
+    }
+  },
+  "life_stages": {
+    "all": {
+      "stages": [
+        {
+          "stage": "Late life (RUL < 30)",
+          "rows": 330,
+          "batteries": 13,
+          "MAE": 13.770547386197954,
+          "bias": 10.200239898102538
+        },
+        {
+          "stage": "Mid life (30\u2013100)",
+          "rows": 411,
+          "batteries": 10,
+          "MAE": 24.581554587307917,
+          "bias": -6.5052165555632255
+        },
+        {
+          "stage": "Early life (RUL > 100)",
+          "rows": 108,
+          "batteries": 3,
+          "MAE": 63.258656932996395,
+          "bias": -61.36419972927917
+        }
+      ],
+      "spread": {
+        "prediction_std": 28.6591540436249,
+        "actual_std": 40.686728242775324,
+        "ratio": 0.7043858103462487
+      }
+    },
+    "live": {
+      "stages": [
+        {
+          "stage": "Late life (RUL < 30)",
+          "rows": 330,
+          "batteries": 13,
+          "MAE": 19.52530380927845,
+          "bias": 15.314663105532038
+        },
+        {
+          "stage": "Mid life (30\u2013100)",
+          "rows": 411,
+          "batteries": 10,
+          "MAE": 28.561947763657347,
+          "bias": -6.734919766046468
+        },
+        {
+          "stage": "Early life (RUL > 100)",
+          "rows": 108,
+          "batteries": 3,
+          "MAE": 64.10366383403942,
+          "bias": -61.8981137124586
+        }
+      ],
+      "spread": {
+        "prediction_std": 30.485603272611897,
+        "actual_std": 40.686728242775324,
+        "ratio": 0.7492763510181032
+      }
+    }
+  },
+  "results": [
+    {
+      "model": "Ridge Regression",
+      "variant": "snapshot + load",
+      "macro_MAE": 17.296160507955886,
+      "MAE": 24.488623603142482,
+      "RMSE": 30.40125682211603,
+      "R2": 0.4410288697103715,
+      "samples": 849
+    },
+    {
+      "model": "Random Forest",
+      "variant": "snapshot + load",
+      "macro_MAE": 19.247268019820403,
+      "MAE": 28.936549416871856,
+      "RMSE": 37.69576285124733,
+      "R2": 0.1406078649608593,
+      "samples": 849
+    },
+    {
+      "model": "XGBoost",
+      "variant": "snapshot + load",
+      "macro_MAE": 20.276929047048686,
+      "MAE": 29.768010856125183,
+      "RMSE": 37.448763708665254,
+      "R2": 0.15183319451439992,
+      "samples": 849
+    },
+    {
+      "model": "Ridge Regression",
+      "variant": "snapshot + curve",
+      "macro_MAE": 22.885954833088018,
+      "MAE": 27.80830559126412,
+      "RMSE": 34.55689990986303,
+      "R2": 0.2777694550751427,
+      "samples": 849
+    },
+    {
+      "model": "Random Forest",
+      "variant": "snapshot + curve",
+      "macro_MAE": 18.518403948417088,
+      "MAE": 28.450522463988147,
+      "RMSE": 36.19722176119622,
+      "R2": 0.207577536048971,
+      "samples": 849
+    },
+    {
+      "model": "XGBoost",
+      "variant": "snapshot + curve",
+      "macro_MAE": 15.864789567848273,
+      "MAE": 24.523458623001517,
+      "RMSE": 31.398448047400425,
+      "R2": 0.40375786063291197,
+      "samples": 849
+    }
+  ],
+  "final_selection_scores": {
+    "Ridge Regression / snapshot + load": 21.97978046079531,
+    "Random Forest / snapshot + load": 19.99351680305311,
+    "XGBoost / snapshot + load": 25.940841060777778,
+    "Ridge Regression / snapshot + curve": 26.676020070944613,
+    "Random Forest / snapshot + curve": 20.444715941440695,
+    "XGBoost / snapshot + curve": 19.74960117170328
+  },
+  "per_battery": [
+    {
+      "battery_id": "B0005",
+      "MAE": 20.963709487128504,
+      "RMSE": 24.572531374784475,
+      "R2": 0.22983507887147003,
+      "samples": 97
+    },
+    {
+      "battery_id": "B0006",
+      "MAE": 20.18602308860192,
+      "RMSE": 22.899189779104475,
+      "R2": -1.3279595673227202,
+      "samples": 52
+    },
+    {
+      "battery_id": "B0007",
+      "MAE": 22.871032016030675,
+      "RMSE": 25.58331995505054,
+      "R2": 0.41627089416054663,
+      "samples": 116
+    },
+    {
+      "battery_id": "B0018",
+      "MAE": 7.9273845688669855,
+      "RMSE": 10.607323159795152,
+      "R2": 0.7079421035267317,
+      "samples": 68
+    },
+    {
+      "battery_id": "B0033",
+      "MAE": 48.13943916295632,
+      "RMSE": 54.25448116098661,
+      "R2": -0.1148750027640757,
+      "samples": 178
+    },
+    {
+      "battery_id": "B0034",
+      "MAE": 41.506718199641426,
+      "RMSE": 44.49800226673877,
+      "R2": -0.7358903030952855,
+      "samples": 117
+    },
+    {
+      "battery_id": "B0041",
+      "MAE": 0.1347192128499349,
+      "RMSE": 0.17166249238464215,
+      "R2": 0.955797983062439,
+      "samples": 3
+    },
+    {
+      "battery_id": "B0045",
+      "MAE": 11.563263130187988,
+      "RMSE": 12.703053276840754,
+      "R2": -18.559704552030862,
+      "samples": 10
+    },
+    {
+      "battery_id": "B0046",
+      "MAE": 3.0701387971639633,
+      "RMSE": 3.979828996615088,
+      "R2": 0.8284701576366025,
+      "samples": 32
+    },
+    {
+      "battery_id": "B0047",
+      "MAE": 8.904391414240786,
+      "RMSE": 9.772493527243581,
+      "R2": -1.7296982055539507,
+      "samples": 19
+    },
+    {
+      "battery_id": "B0048",
+      "MAE": 5.672636995996748,
+      "RMSE": 6.626733353582322,
+      "R2": 0.5984012407550318,
+      "samples": 35
+    },
+    {
+      "battery_id": "B0054",
+      "MAE": 11.3687722055093,
+      "RMSE": 17.788150698337535,
+      "R2": 0.10108436003759635,
+      "samples": 65
+    },
+    {
+      "battery_id": "B0055",
+      "MAE": 8.033268075240287,
+      "RMSE": 10.072110367847255,
+      "R2": 0.6251943081449649,
+      "samples": 57
+    }
+  ],
+  "group_cv": [
+    {
+      "fold": 1,
+      "test_batteries": [
+        "B0005"
+      ],
+      "chosen_all": "XGBoost / snapshot + curve",
+      "chosen_live": "Random Forest / snapshot + load",
+      "MAE": 20.963709487128504,
+      "RMSE": 24.572531374784475,
+      "R2": 0.22983507887147003,
+      "samples": 97
+    },
+    {
+      "fold": 2,
+      "test_batteries": [
+        "B0006"
+      ],
+      "chosen_all": "XGBoost / snapshot + curve",
+      "chosen_live": "Ridge Regression / snapshot + load",
+      "MAE": 20.18602308860192,
+      "RMSE": 22.899189779104475,
+      "R2": -1.3279595673227202,
+      "samples": 52
+    },
+    {
+      "fold": 3,
+      "test_batteries": [
+        "B0007"
+      ],
+      "chosen_all": "XGBoost / snapshot + curve",
+      "chosen_live": "XGBoost / snapshot + load",
+      "MAE": 22.871032016030675,
+      "RMSE": 25.58331995505054,
+      "R2": 0.41627089416054663,
+      "samples": 116
+    },
+    {
+      "fold": 4,
+      "test_batteries": [
+        "B0018"
+      ],
+      "chosen_all": "Random Forest / snapshot + curve",
+      "chosen_live": "Random Forest / snapshot + load",
+      "MAE": 7.9273845688669855,
+      "RMSE": 10.607323159795152,
+      "R2": 0.7079421035267317,
+      "samples": 68
+    },
+    {
+      "fold": 5,
+      "test_batteries": [
+        "B0033"
+      ],
+      "chosen_all": "Random Forest / snapshot + load",
+      "chosen_live": "Random Forest / snapshot + load",
+      "MAE": 48.13943916295632,
+      "RMSE": 54.25448116098661,
+      "R2": -0.1148750027640757,
+      "samples": 178
+    },
+    {
+      "fold": 6,
+      "test_batteries": [
+        "B0034"
+      ],
+      "chosen_all": "Random Forest / snapshot + curve",
+      "chosen_live": "Random Forest / snapshot + load",
+      "MAE": 41.506718199641426,
+      "RMSE": 44.49800226673877,
+      "R2": -0.7358903030952855,
+      "samples": 117
+    },
+    {
+      "fold": 7,
+      "test_batteries": [
+        "B0041"
+      ],
+      "chosen_all": "XGBoost / snapshot + curve",
+      "chosen_live": "Random Forest / snapshot + load",
+      "MAE": 0.1347192128499349,
+      "RMSE": 0.17166249238464215,
+      "R2": 0.955797983062439,
+      "samples": 3
+    },
+    {
+      "fold": 8,
+      "test_batteries": [
+        "B0045"
+      ],
+      "chosen_all": "XGBoost / snapshot + curve",
+      "chosen_live": "Random Forest / snapshot + load",
+      "MAE": 11.563263130187988,
+      "RMSE": 12.703053276840754,
+      "R2": -18.559704552030862,
+      "samples": 10
+    },
+    {
+      "fold": 9,
+      "test_batteries": [
+        "B0046"
+      ],
+      "chosen_all": "XGBoost / snapshot + curve",
+      "chosen_live": "Random Forest / snapshot + load",
+      "MAE": 3.0701387971639633,
+      "RMSE": 3.979828996615088,
+      "R2": 0.8284701576366025,
+      "samples": 32
+    },
+    {
+      "fold": 10,
+      "test_batteries": [
+        "B0047"
+      ],
+      "chosen_all": "XGBoost / snapshot + curve",
+      "chosen_live": "Random Forest / snapshot + load",
+      "MAE": 8.904391414240786,
+      "RMSE": 9.772493527243581,
+      "R2": -1.7296982055539507,
+      "samples": 19
+    },
+    {
+      "fold": 11,
+      "test_batteries": [
+        "B0048"
+      ],
+      "chosen_all": "XGBoost / snapshot + curve",
+      "chosen_live": "Random Forest / snapshot + load",
+      "MAE": 5.672636995996748,
+      "RMSE": 6.626733353582322,
+      "R2": 0.5984012407550318,
+      "samples": 35
+    },
+    {
+      "fold": 12,
+      "test_batteries": [
+        "B0054"
+      ],
+      "chosen_all": "Random Forest / snapshot + load",
+      "chosen_live": "Random Forest / snapshot + load",
+      "MAE": 11.3687722055093,
+      "RMSE": 17.788150698337535,
+      "R2": 0.10108436003759635,
+      "samples": 65
+    },
+    {
+      "fold": 13,
+      "test_batteries": [
+        "B0055"
+      ],
+      "chosen_all": "XGBoost / snapshot + curve",
+      "chosen_live": "Random Forest / snapshot + load",
+      "MAE": 8.033268075240287,
+      "RMSE": 10.072110367847255,
+      "R2": 0.6251943081449649,
+      "samples": 57
+    }
+  ],
+  "permutation_importance": [
+    {
+      "feature": "capacity_ratio",
+      "MAE_increase": 2.574144100730723,
+      "std": 0.0
+    },
+    {
+      "feature": "cycle",
+      "MAE_increase": 2.3509092815924904,
+      "std": 0.0
+    },
+    {
+      "feature": "mean_voltage_drop",
+      "MAE_increase": 0.8229026853439366,
+      "std": 0.0
+    },
+    {
+      "feature": "temperature_rise",
+      "MAE_increase": 0.3688563192989804,
+      "std": 0.0
+    },
+    {
+      "feature": "capacity_fade",
+      "MAE_increase": 0.16858049017106339,
+      "std": 0.0
+    },
+    {
+      "feature": "resistance_ratio",
+      "MAE_increase": 0.11550741540554284,
+      "std": 0.0
+    },
+    {
+      "feature": "energy_wh",
+      "MAE_increase": 0.11086807817432011,
+      "std": 0.0
+    },
+    {
+      "feature": "resistance",
+      "MAE_increase": 0.08560205383080921,
+      "std": 0.0
+    },
+    {
+      "feature": "fade_per_cycle",
+      "MAE_increase": 0.05192724046414006,
+      "std": 0.0
+    },
+    {
+      "feature": "ic_peak_voltage",
+      "MAE_increase": 0.0034043197090741985,
+      "std": 0.0
+    },
+    {
+      "feature": "initial_capacity",
+      "MAE_increase": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "temperature",
+      "MAE_increase": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "ic_peak",
+      "MAE_increase": -0.05206003431098745,
+      "std": 0.0
+    },
+    {
+      "feature": "early_voltage_slope",
+      "MAE_increase": -0.07653903480328657,
+      "std": 0.0
+    },
+    {
+      "feature": "capacity",
+      "MAE_increase": -0.07932149694602875,
+      "std": 0.0
+    },
+    {
+      "feature": "mean_voltage",
+      "MAE_increase": -0.09576106973291937,
+      "std": 0.0
+    },
+    {
+      "feature": "load_current",
+      "MAE_increase": -0.8139899138616616,
+      "std": 0.0
+    },
+    {
+      "feature": "ic_peak_ratio",
+      "MAE_increase": -0.8652986087274896,
+      "std": 0.0
+    }
+  ],
+  "evaluated_batteries": [
+    "B0005",
+    "B0006",
+    "B0007",
+    "B0018",
+    "B0033",
+    "B0034",
+    "B0041",
+    "B0045",
+    "B0046",
+    "B0047",
+    "B0048",
+    "B0054",
+    "B0055"
+  ],
+  "censored_batteries": [
+    "B0025",
+    "B0026",
+    "B0027",
+    "B0028",
+    "B0029",
+    "B0030",
+    "B0031",
+    "B0032",
+    "B0036",
+    "B0038",
+    "B0039",
+    "B0040",
+    "B0042",
+    "B0043",
+    "B0044",
+    "B0053",
+    "B0056"
+  ],
+  "excluded_batteries": [
+    "B0050",
+    "B0052"
+  ],
+  "source_rows": 2747,
+  "source_batteries": 34,
+  "eligible_rows": 849,
+  "observed_eol_batteries": 15,
+  "label_rules": {
+    "threshold": 0.8,
+    "reference_discharges": 3,
+    "warmup_window": 10,
+    "recovery_limit": 0.9
+  },
+  "changed_labels_vs_v3": 21,
+  "validation_absolute_error_p90": 64.83715218990247,
+  "versions": {
+    "python": "3.13.13",
+    "numpy": "2.2.4",
+    "pandas": "3.0.2",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.2.0"
+  },
+  "hyperparameters": {
+    "Ridge Regression": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('ridge', Ridge(alpha=10))])",
+    "Random Forest": "RandomForestRegressor(max_depth=8, min_samples_leaf=5, n_estimators=200,\n                      n_jobs=2, random_state=42)",
+    "XGBoost": "XGBRegressor(base_score=None, booster=None, callbacks=None,\n             colsample_bylevel=None, colsample_bynode=None,\n             colsample_bytree=0.9, device=None, early_stopping_rounds=None,\n             enable_categorical=False, eval_metric=None, feature_types=None,\n             feature_weights=None, gamma=None, grow_policy=None,\n             importance_type=None, interaction_constraints=None,\n             learning_rate=0.04, max_bin=None, max_cat_threshold=None,\n             max_cat_to_onehot=None, max_delta_step=None, max_depth=3,\n             max_leaves=None, min_child_weight=5, missing=nan,\n             monotone_constraints=None, multi_strategy=None, n_estimators=180,\n             n_jobs=2, num_parallel_tree=None, ...)"
+  },
+  "limitations": [
+    "No untouched test batteries remain: every battery was inspected during development. Nested leave-one-battery-out CV is the least biased estimate available, not a substitute for an external dataset.",
+    "Load-aware label rules were designed after inspecting this dataset and need confirmation on independent data.",
+    "Few independent batteries (13 evaluated); cycle rows within a battery are correlated.",
+    "Censored batteries are not used for fitting or metrics, which biases the sample toward cells that faded within the recording.",
+    "Live predictions use the snapshot + load model because manual inputs have no raw discharge curve; the curve model is evaluated but needs a raw curve.",
+    "The validation error percentile is descriptive, not a calibrated prediction interval.",
+    "Permutation importance with correlated features shows association, not causation.",
+    "No validation on other chemistries or EV packs."
+  ]
+}

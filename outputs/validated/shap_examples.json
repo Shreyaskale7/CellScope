@@ -1,0 +1,58 @@
+{
+  "model": "Ridge Regression / noise_augmented",
+  "method": "Exact interventional linear Shapley values",
+  "note": "Contributions explain the raw regression output before nonnegative clipping and the 80% EOL rule. Correlated features limit causal interpretation. Examples include two largest test errors and one smallest error. Background is original training measurements only.",
+  "examples": [
+    {
+      "battery_id": "B0041",
+      "cycle": 6,
+      "actual_rul": 0.0,
+      "raw_prediction": -6.864161449879667,
+      "displayed_prediction": 0.0,
+      "base_value": 35.99491810864578,
+      "contributions": {
+        "cycle": 5.882970423322368,
+        "capacity": -100.19986321781718,
+        "initial_capacity": 44.90134447905051,
+        "temperature": -25.145206295035052,
+        "capacity_ratio": 29.516115502319018,
+        "capacity_fade": 2.1981878747177177,
+        "fade_per_cycle": -0.012628325082813656
+      }
+    },
+    {
+      "battery_id": "B0042",
+      "cycle": 40,
+      "actual_rul": 2.0,
+      "raw_prediction": 39.91336969312033,
+      "displayed_prediction": 39.9,
+      "base_value": 35.99491810864578,
+      "contributions": {
+        "cycle": -0.5648535826209847,
+        "capacity": -2.8705394523382854,
+        "initial_capacity": -1.6375076652008609,
+        "temperature": -1.11392444824911,
+        "capacity_ratio": 17.043311619142916,
+        "capacity_fade": -6.917066074918114,
+        "fade_per_cycle": -0.020968811341004822
+      }
+    },
+    {
+      "battery_id": "B0042",
+      "cycle": 41,
+      "actual_rul": 1.0,
+      "raw_prediction": 38.716285597470765,
+      "displayed_prediction": 38.7,
+      "base_value": 35.99491810864578,
+      "contributions": {
+        "cycle": -0.7544954651487303,
+        "capacity": -3.778158221995242,
+        "initial_capacity": -1.6375076652008609,
+        "temperature": -1.11392444824911,
+        "capacity_ratio": 17.895982426307114,
+        "capacity_fade": -7.868109196926355,
+        "fade_per_cycle": -0.02241993996182317
+      }
+    }
+  ]
+}

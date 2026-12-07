@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "seed": 42,
+  "selected": "XGBoost / snapshot + curve",
+  "results": [
+    {
+      "model": "Ridge Regression",
+      "variant": "snapshot",
+      "grouped_macro_MAE": 31.18578794148354,
+      "battery_MAE_std": 21.916435112766862,
+      "diagnostic_test_MAE": 23.747118158906392
+    },
+    {
+      "model": "Random Forest",
+      "variant": "snapshot",
+      "grouped_macro_MAE": 17.881087934212317,
+      "battery_MAE_std": 17.67491198207189,
+      "diagnostic_test_MAE": 8.498888602620461
+    },
+    {
+      "model": "XGBoost",
+      "variant": "snapshot",
+      "grouped_macro_MAE": 16.227861887132452,
+      "battery_MAE_std": 15.289545193946726,
+      "diagnostic_test_MAE": 6.896390646696091
+    },
+    {
+      "model": "Ridge Regression",
+      "variant": "snapshot + load current",
+      "grouped_macro_MAE": 31.980963432815546,
+      "battery_MAE_std": 30.05592718184153,
+      "diagnostic_test_MAE": 23.098330586431683
+    },
+    {
+      "model": "Random Forest",
+      "variant": "snapshot + load current",
+      "grouped_macro_MAE": 22.580548505732423,
+      "battery_MAE_std": 19.302838291158587,
+      "diagnostic_test_MAE": 9.605785236060719
+    },
+    {
+      "model": "XGBoost",
+      "variant": "snapshot + load current",
+      "grouped_macro_MAE": 18.528339353541007,
+      "battery_MAE_std": 16.023945694012216,
+      "diagnostic_test_MAE": 6.289916431361979
+    },
+    {
+      "model": "Ridge Regression",
+      "variant": "snapshot + curve",
+      "grouped_macro_MAE": 21.090611046582612,
+      "battery_MAE_std": 15.66146178615742,
+      "diagnostic_test_MAE": 37.987748313858134
+    },
+    {
+      "model": "Random Forest",
+      "variant": "snapshot + curve",
+      "grouped_macro_MAE": 15.13420979800538,
+      "battery_MAE_std": 13.21827696832746,
+      "diagnostic_test_MAE": 8.165992026558145
+    },
+    {
+      "model": "XGBoost",
+      "variant": "snapshot + curve",
+      "grouped_macro_MAE": 14.110195986520973,
+      "battery_MAE_std": 12.3579802129622,
+      "diagnostic_test_MAE": 7.651062997904691
+    }
+  ],
+  "xgboost_curve_importance": [
+    {
+      "feature": "ic_peak_ratio",
+      "gain_share": 0.4581834673881531
+    },
+    {
+      "feature": "energy_wh",
+      "gain_share": 0.22230836749076843
+    },
+    {
+      "feature": "resistance",
+      "gain_share": 0.06610686331987381
+    },
+    {
+      "feature": "initial_capacity",
+      "gain_share": 0.050083011388778687
+    },
+    {
+      "feature": "mean_voltage",
+      "gain_share": 0.02854180335998535
+    },
+    {
+      "feature": "ic_peak_voltage",
+      "gain_share": 0.02703549526631832
+    },
+    {
+      "feature": "capacity_fade",
+      "gain_share": 0.0233917273581028
+    },
+    {
+      "feature": "capacity",
+      "gain_share": 0.02303210273385048
+    },
+    {
+      "feature": "temperature_rise",
+      "gain_share": 0.021482152864336967
+    },
+    {
+      "feature": "ic_peak",
+      "gain_share": 0.02003258466720581
+    },
+    {
+      "feature": "capacity_ratio",
+      "gain_share": 0.016204822808504105
+    },
+    {
+      "feature": "load_current",
+      "gain_share": 0.008755899965763092
+    },
+    {
+      "feature": "mean_voltage_drop",
+      "gain_share": 0.008296857587993145
+    },
+    {
+      "feature": "resistance_ratio",
+      "gain_share": 0.007885177619755268
+    },
+    {
+      "feature": "cycle",
+      "gain_share": 0.007404710166156292
+    },
+    {
+      "feature": "early_voltage_slope",
+      "gain_share": 0.004617719445377588
+    },
+    {
+      "feature": "temperature",
+      "gain_share": 0.004007634706795216
+    },
+    {
+      "feature": "fade_per_cycle",
+      "gain_share": 0.0026295825373381376
+    }
+  ],
+  "development_batteries": [
+    "B0005",
+    "B0006",
+    "B0007",
+    "B0018",
+    "B0026",
+    "B0040",
+    "B0043",
+    "B0045",
+    "B0046",
+    "B0047",
+    "B0048",
+    "B0050"
+  ],
+  "diagnostic_batteries": [
+    "B0041",
+    "B0042",
+    "B0044"
+  ],
+  "validation_folds": [
+    [
+      "B0007"
+    ],
+    [
+      "B0005"
+    ],
+    [
+      "B0018",
+      "B0047",
+      "B0050"
+    ],
+    [
+      "B0006",
+      "B0046",
+      "B0048"
+    ],
+    [
+      "B0026",
+      "B0040",
+      "B0043",
+      "B0045"
+    ]
+  ],
+  "curve_features": [
+    "load_current",
+    "resistance",
+    "mean_voltage",
+    "energy_wh",
+    "ic_peak",
+    "ic_peak_voltage",
+    "early_voltage_slope",
+    "temperature_rise",
+    "resistance_ratio",
+    "mean_voltage_drop",
+    "ic_peak_ratio"
+  ],
+  "unusable_raw_records": 3,
+  "source_sha256": "503a1208c86d550a4313a833ef5d9ab4a4b4b1f468f5749d34b7db0fef1f5d0c",
+  "versions": {
+    "numpy": "2.2.4",
+    "pandas": "3.0.2",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.2.0"
+  },
+  "hyperparameters": {
+    "Ridge Regression": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('ridge', Ridge(alpha=10))])",
+    "Random Forest": "RandomForestRegressor(max_depth=8, min_samples_leaf=5, n_estimators=200,\n                      n_jobs=2, random_state=42)",
+    "XGBoost": "XGBRegressor(base_score=None, booster=None, callbacks=None,\n             colsample_bylevel=None, colsample_bynode=None,\n             colsample_bytree=0.9, device=None, early_stopping_rounds=None,\n             enable_categorical=False, eval_metric=None, feature_types=None,\n             feature_weights=None, gamma=None, grow_policy=None,\n             importance_type=None, interaction_constraints=None,\n             learning_rate=0.04, max_bin=None, max_cat_threshold=None,\n             max_cat_to_onehot=None, max_delta_step=None, max_depth=3,\n             max_leaves=None, min_child_weight=5, missing=nan,\n             monotone_constraints=None, multi_strategy=None, n_estimators=180,\n             n_jobs=2, num_parallel_tree=None, ...)"
+  },
+  "reproduce": "python scripts/train_curve_models.py (requires outputs/validated/evaluation.json)",
+  "protocol": "Five-fold battery-grouped CV on development batteries; inspected v3 test batteries are diagnostic only. Curve features use only the current discharge and the battery's first discharge."
+}

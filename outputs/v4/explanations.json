@@ -1,0 +1,52 @@
+{
+  "model": "Random Forest / snapshot + load",
+  "method": "Exact interventional Shapley values over the five measured inputs (all 32 coalitions)",
+  "note": "Displayed prediction is the nested-CV prediction for this row; contributions explain the final live model's raw output before the output policy. Examples: two largest and one smallest nested-CV errors. Background: 40 evaluated measurements.",
+  "examples": [
+    {
+      "battery_id": "B0005",
+      "cycle": 106,
+      "actual_rul": 0.0,
+      "raw_prediction": 2.048267221198227,
+      "displayed_prediction": 0.0,
+      "base_value": 46.376705625665245,
+      "contributions": {
+        "cycle": 0.4048958078410393,
+        "capacity": -7.897648282092721,
+        "initial_capacity": -20.035354242207795,
+        "temperature": 0.00924871933621804,
+        "load_current": -16.80958040734376
+      }
+    },
+    {
+      "battery_id": "B0033",
+      "cycle": 12,
+      "actual_rul": 176.0,
+      "raw_prediction": 171.96274777999773,
+      "displayed_prediction": 84.27148877429761,
+      "base_value": 46.376705625665245,
+      "contributions": {
+        "cycle": 12.588773577156818,
+        "capacity": 43.14733796641043,
+        "initial_capacity": 20.678672798643696,
+        "temperature": 0.008949798812305095,
+        "load_current": 49.16230801330924
+      }
+    },
+    {
+      "battery_id": "B0034",
+      "cycle": 114,
+      "actual_rul": 13.0,
+      "raw_prediction": 84.97803066049451,
+      "displayed_prediction": 114.24776021976389,
+      "base_value": 46.376705625665245,
+      "contributions": {
+        "cycle": -4.740406792559535,
+        "capacity": 30.05040701209476,
+        "initial_capacity": 5.180906546308036,
+        "temperature": 0.009087298812298054,
+        "load_current": 8.101330970173702
+      }
+    }
+  ]
+}

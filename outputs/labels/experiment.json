@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "seed": 42,
+  "selected": "XGBoost / snapshot + curve",
+  "results": [
+    {
+      "model": "Ridge Regression",
+      "variant": "snapshot",
+      "grouped_macro_MAE": 18.384186861704404,
+      "battery_MAE_std": 12.494532686219635,
+      "diagnostic_test_MAE": 0.6232268269452396
+    },
+    {
+      "model": "Random Forest",
+      "variant": "snapshot",
+      "grouped_macro_MAE": 19.266609870896996,
+      "battery_MAE_std": 15.811877484552202,
+      "diagnostic_test_MAE": 4.504413834890408
+    },
+    {
+      "model": "XGBoost",
+      "variant": "snapshot",
+      "grouped_macro_MAE": 19.548405037413964,
+      "battery_MAE_std": 16.058918124683785,
+      "diagnostic_test_MAE": 0.6171529293060303
+    },
+    {
+      "model": "Ridge Regression",
+      "variant": "snapshot + curve",
+      "grouped_macro_MAE": 23.632988517833976,
+      "battery_MAE_std": 16.324285903978367,
+      "diagnostic_test_MAE": 5.835861424373803
+    },
+    {
+      "model": "Random Forest",
+      "variant": "snapshot + curve",
+      "grouped_macro_MAE": 18.358462182851643,
+      "battery_MAE_std": 14.123740520731445,
+      "diagnostic_test_MAE": 2.781599724866263
+    },
+    {
+      "model": "XGBoost",
+      "variant": "snapshot + curve",
+      "grouped_macro_MAE": 16.493877155434003,
+      "battery_MAE_std": 12.994867810901253,
+      "diagnostic_test_MAE": 0.1347192128499349
+    }
+  ],
+  "label_rules": {
+    "threshold": 0.8,
+    "reference_discharges": 3,
+    "warmup_window": 10,
+    "recovery_limit": 0.9,
+    "invalid_band": "50-150% of centred 5-discharge regime median",
+    "erratic": "over 15% of steps change >30%"
+  },
+  "label_counts": {
+    "censored": 17,
+    "observed": 15,
+    "excluded: erratic capacity": 2
+  },
+  "changed_labels": 21,
+  "eligible_rows": 849,
+  "development_batteries": [
+    "B0005",
+    "B0006",
+    "B0007",
+    "B0018",
+    "B0033",
+    "B0034",
+    "B0045",
+    "B0046",
+    "B0047",
+    "B0048",
+    "B0054",
+    "B0055"
+  ],
+  "diagnostic_batteries": [
+    "B0041"
+  ],
+  "validation_folds": [
+    [
+      "B0033"
+    ],
+    [
+      "B0034",
+      "B0047",
+      "B0048"
+    ],
+    [
+      "B0006",
+      "B0007"
+    ],
+    [
+      "B0005",
+      "B0045",
+      "B0055"
+    ],
+    [
+      "B0018",
+      "B0046",
+      "B0054"
+    ]
+  ],
+  "source_sha256": "503a1208c86d550a4313a833ef5d9ab4a4b4b1f468f5749d34b7db0fef1f5d0c",
+  "versions": {
+    "numpy": "2.2.4",
+    "pandas": "3.0.2",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.2.0"
+  },
+  "reproduce": "python scripts/train_load_aware_models.py (requires outputs/validated/evaluation.json)",
+  "protocol": "Five-fold battery-grouped CV on development batteries under load-aware labels. Features: v3 snapshot features with the regime reference as initial capacity, plus load current (and curve features). Rows start after 10 valid discharges in the regime, so the reference uses only past data."
+}
