@@ -20,7 +20,7 @@ def test_dashboard_navigation_prediction_and_recorded_inputs():
             assert not at.exception, str(at.exception)
             result = at.session_state["history_result"]["results"][0]
             assert result["predicted_rul"] >= 0 and not at.error
-            for page in ["Predict & compare", "Battery explorer", "Model evaluation", "Batch analysis", "Overview"]:
+            for page in ["Predict & compare", "Battery explorer", "Model evaluation", "Batch analysis", "Lifecycle laboratory", "Overview"]:
                 at.sidebar.radio[0].set_value(page).run()
                 assert not at.exception, str(at.exception)
             at.sidebar.radio[0].set_value("Predict & compare").run()
@@ -30,7 +30,7 @@ def test_dashboard_navigation_prediction_and_recorded_inputs():
             assert at.session_state["prediction"]["predicted_rul_cycles"] >= 0
             assert len(at.session_state["scenarios"]) == 1
             spread = at.session_state["model_range"]
-            assert len(spread) == 3 and spread[at.session_state["prediction"]["model_used"]] == at.session_state["prediction"]["predicted_rul_cycles"]
+            assert len(spread) == 4 and spread[at.session_state["prediction"]["model_used"]] == at.session_state["prediction"]["predicted_rul_cycles"]
             at.selectbox[0].select("B0005").run()
             expected = client.get("/api/cycles").json()
             rows = [r for r in expected if r["battery_id"] == "B0005" and r["valid_discharge"] and r["load_current"] is not None]

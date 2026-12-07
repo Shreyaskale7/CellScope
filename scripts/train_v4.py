@@ -2,8 +2,8 @@
 
 Every observed-EOL battery has been inspected during development, so no untouched test
 set remains. Headline metrics therefore come from nested leave-one-battery-out CV:
-for each held-out battery, the model is chosen by inner 4-fold grouped CV on the other
-batteries only, refitted on them, and scored once on the held-out battery.
+for each held-out battery, the model is chosen by inner leave-one-battery-out CV on the
+other batteries only, refitted on them, and scored once on the held-out battery.
 """
 import sys, json, hashlib, platform
 from datetime import datetime, timezone
@@ -17,7 +17,8 @@ import sklearn, xgboost
 from sklearn.base import clone
 from sklearn.impute import SimpleImputer
 from sklearn.pipeline import make_pipeline
-from sklearn.model_selection import GroupKFold, LeaveOneGroupOut
+from sklearn.model_selection import LeaveOneGroupOut
+from sklearn.ensemble import VotingRegressor
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 from sklearn.inspection import permutation_importance
 from battery_ml.data import SOURCE
@@ -31,9 +32,18 @@ MODEL = ROOT / "models/v4"
 SEED = 42
 
 
+AVERAGE = "Average of three"
+
+
 def candidates():
-    return {f"{name} / {variant}": (make_pipeline(SimpleImputer(strategy="median"), est), extra)
-            for variant, extra in VARIANTS.items() for name, est in estimators().items()}
+    """Ridge, Random Forest, XGBoost and their equal-weight average, on each feature set."""
+    out = {}
+    for variant, extra in VARIANTS.items():
+        members = estimators()
+        for name, est in members.items():
+            out[f"{name} / {variant}"] = (make_pipeline(SimpleImputer(strategy="median"), est), extra)
+        out[f"{AVERAGE} / {variant}"] = (make_pipeline(SimpleImputer(strategy="median"), VotingRegressor(list(members.items()))), extra)
+    return out
 
 
 def metrics(y, p):
@@ -52,8 +62,9 @@ def fit(key, frame):
 
 
 def inner_scores(train):
-    """Grouped CV MAE (mean per battery) of every candidate, using only `train`."""
-    folds = list(GroupKFold(min(4, train.battery_id.nunique())).split(train, groups=train.battery_id))
+    """Leave-one-battery-out MAE (mean per battery) of every candidate, using only `train`.
+    With 12-13 batteries, 4-fold CV tested only ~3 batteries per fold and its ranking was noisy."""
+    folds = list(LeaveOneGroupOut().split(train, groups=train.battery_id))
     scores = {}
     for key in candidates():
         parts = []
@@ -158,7 +169,7 @@ def main():
         "schema_version": 4, "seed": SEED, "created_utc": datetime.now(timezone.utc).isoformat(),
         "source_sha256": hashlib.sha256(SOURCE.read_bytes()).hexdigest(),
         "selected_model": selected, "live_model": live_selected,
-        "selection_rule": "Grouped 4-fold CV mean per-battery MAE on all evaluated batteries; headline metrics come from nested leave-one-battery-out CV that repeats this selection without the held-out battery.",
+        "selection_rule": "Leave-one-battery-out CV mean per-battery MAE on all evaluated batteries, over Ridge, Random Forest, XGBoost and their average; headline metrics come from nested leave-one-battery-out CV that repeats this selection without the held-out battery.",
         "headline": headline, "life_stages": life_stages, "results": results, "final_selection_scores": final_scores,
         "per_battery": per_battery, "group_cv": folds_log, "permutation_importance": importance,
         "evaluated_batteries": batteries, "censored_batteries": sorted(full.loc[full.la_status == "censored", "battery_id"].unique().tolist()),

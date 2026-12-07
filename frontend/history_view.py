@@ -228,3 +228,38 @@ def render(api=None, cycles=None, chart=None, metrics=None):
         with st.expander('Reproducibility'):
             st.markdown(f"**Command:** `{manifest.get('reproduce', 'python scripts/train_history_models.py')}`")
             st.json({k: manifest.get(k) for k in ['seed', 'source_sha256', 'versions', 'development_batteries', 'diagnostic_batteries', 'validation_folds', 'eol_rule', 'windows', 'hyperparameters']}, expanded=False)
+
+    with tabs[3]:
+        st.subheader('Predict from your measured history')
+        st.write('Upload one or more cells. Capacities must be in Ah and ambient temperature in degrees Celsius. Initial capacity must be constant per cell.')
+        template='battery_id,cycle,capacity,initial_capacity,temperature\ncell_A,1,1.86,1.86,24\ncell_A,2,1.85,1.86,24\ncell_A,3,1.84,1.86,24\n'
+        st.download_button('Download historical CSV template',template,'history_template.csv','text/csv')
+        upload=st.file_uploader('Historical measurements',type=['csv'],key='history_upload')
+        selected=st.selectbox('Model for uploaded history',list(frame.model.unique()),index=list(frame.model.unique()).index(manifest['selected']))
+        if st.button('Analyze uploaded history',type='primary',disabled=upload is None):
+            with st.spinner('Validating history and comparing models…'):
+                try:
+                    result=api('/api/history/predict','post',params={'model':selected},files={'file':(upload.name,upload.getvalue(),'text/csv')})
+                    st.session_state['history_result']=result
+                    st.session_state['history_source']=upload.name
+                except RuntimeError as exc:
+                    st.session_state.pop('history_result',None)
+                    st.error(str(exc))
+        result=st.session_state.get('history_result')
+        if result:
+            st.caption('Results for '+st.session_state['history_source'])
+            for cell in result['results']:
+                with st.container(border=True):
+                    st.subheader(cell['battery_id'])
+                    a,b,c=st.columns(3)
+                    a.metric('Estimated remaining cycles',f"{cell['predicted_rul']:.1f}")
+                    b.metric('State of health',f"{cell['soh_percent']:.1f}%")
+                    c.metric('Measurements available',cell['observations'])
+                    st.write('Model: '+cell['selected_model'])
+                    st.write(f"Recent capacity slope: {cell['recent_slope']:.5f} Ah/cycle. Longer-window slope: {cell['longer_slope']:.5f} Ah/cycle.")
+                    for warning in cell['warnings']:st.warning(warning)
+                    st.caption(cell['interpretation'])
+                    st.dataframe(pd.DataFrame(cell['comparisons']),hide_index=True,width='stretch')
+                    with st.expander('Inspect exact features and quality flags'):
+                        st.json({'features':cell['features'],'quality':cell['quality']})
+            st.download_button('Download historical prediction evidence',json.dumps(result,indent=2),'history_evidence.json','application/json')

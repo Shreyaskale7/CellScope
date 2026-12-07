@@ -57,7 +57,7 @@
       "model": "Random Forest / history",
       "grouped_macro_MAE": 18.97489801297061,
       "battery_MAE_std": 17.468142895176154,
-      "diagnostic_test_MAE": 8.944717104348044
+      "diagnostic_test_MAE": 8.944717104348046
     },
     {
       "model": "XGBoost / history",

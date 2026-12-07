@@ -73,10 +73,10 @@ Batteries split as follows:
 - **Snapshot + load:** cycle, capacity, reference capacity, temperature, load current, plus capacity ratio, fade and fade per cycle.
 - **Snapshot + curve:** adds the raw discharge-curve indicators from `battery_ml/curves.py`. These are resistance, plateau voltage, energy, incremental-capacity (dQ/dV) peak, early voltage slope and temperature rise, plus their ratios to the in-regime reference discharges.
 
-**Models.** Ridge Regression, Random Forest and XGBoost with each feature set. Six candidates in total.
+**Models.** Ridge Regression, Random Forest, XGBoost and their equal-weight average (`VotingRegressor`) with each feature set. Eight candidates in total.
 
 **Evaluation.** Every battery was inspected during development, so no untouched test set remains. Headline metrics come from **nested leave-one-battery-out CV**:
-- For each held-out battery, inner 4-fold grouped CV on the other batteries chooses the candidate.
+- For each held-out battery, inner leave-one-battery-out CV on the other batteries chooses the candidate. (An earlier 4-fold version tested only ~3 batteries per fold and its ranking was noisy.)
 - That candidate is refitted on the other batteries and scored once on the held-out battery.
 - Final models are chosen by grouped CV on all 13 batteries and refitted on all of them.
 
@@ -86,12 +86,12 @@ Batteries split as follows:
 
 | Nested leave-one-battery-out | MAE per battery | Pooled MAE | Pooled RMSE | Pooled R² |
 |---|---:|---:|---:|---:|
-| Best overall (selection among all six) | **16.2** | 25.3 | 33.6 | **0.32** |
-| Live model (selection among snapshot + load) | 19.9 | 29.6 | 38.0 | 0.13 |
+| Selection among all eight | 16.9 | 25.7 | 32.5 | 0.36 |
+| Live model (selection among snapshot + load) | **16.8** | 24.4 | 30.0 | **0.45** |
 
 All errors are in cycles.
 
-- Final selection: **XGBoost / snapshot + curve** overall, and **Random Forest / snapshot + load** for manual predictions.
+- Final selection: **XGBoost / snapshot + curve** overall, and **Average of three / snapshot + load** for manual predictions.
 - Pooled error is dominated by the long-lived 4 A batteries B0033 and B0034 (EOL at cycles 188 and 127). The MAE per battery weights each battery equally.
 - Every live prediction includes exact interventional Shapley values over its five inputs (`battery_ml/explain.py`: all 32 coalitions, no `shap` dependency).
 
@@ -101,13 +101,13 @@ Exact values: [manifest](outputs/v4/evaluation.json), [held-out predictions](out
 
 | Stage | Rows | Batteries | MAE | Bias |
 |---|---:|---:|---:|---:|
-| Late (RUL < 30) | 330 | 13 | 13.8 | +10.2 |
-| Mid (30–100) | 411 | 10 | 24.6 | −6.5 |
-| Early (RUL > 100) | 108 | 3 | 63.3 | −61.4 |
+| Late (RUL < 30) | 330 | 13 | 18.0 | +13.5 |
+| Mid (30–100) | 411 | 10 | 24.4 | −3.8 |
+| Early (RUL > 100) | 108 | 3 | 54.0 | −52.1 |
 
 - Error is lowest near end of life, where it matters most.
 - Early life is strongly under-predicted, but only three batteries have more than 100 cycles left, so that row is weak evidence.
-- Predictions spread 70% as widely as the true values: they shrink toward the average but do not collapse. All of this is saved under `life_stages` in `outputs/v4/evaluation.json`.
+- Predictions spread 75% as widely as the true values: they shrink toward the average but do not collapse. All of this is saved under `life_stages` in `outputs/v4/evaluation.json`.
 
 ### Why v3 is superseded
 

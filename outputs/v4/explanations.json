@@ -1,5 +1,5 @@
 {
-  "model": "Random Forest / snapshot + load",
+  "model": "Average of three / snapshot + load",
   "method": "Exact interventional Shapley values over the five measured inputs (all 32 coalitions)",
   "note": "Displayed prediction is the nested-CV prediction for this row; contributions explain the final live model's raw output before the output policy. Examples: two largest and one smallest nested-CV errors. Background: 40 evaluated measurements.",
   "examples": [
@@ -7,45 +7,45 @@
       "battery_id": "B0005",
       "cycle": 106,
       "actual_rul": 0.0,
-      "raw_prediction": 2.048267221198227,
+      "raw_prediction": 3.8715719428201267,
       "displayed_prediction": 0.0,
-      "base_value": 46.376705625665245,
+      "base_value": 45.48423515809315,
       "contributions": {
-        "cycle": 0.4048958078410393,
-        "capacity": -7.897648282092721,
-        "initial_capacity": -20.035354242207795,
-        "temperature": 0.00924871933621804,
-        "load_current": -16.80958040734376
+        "cycle": -7.108468464080427,
+        "capacity": -3.2463880803056058,
+        "initial_capacity": -19.39426175758406,
+        "temperature": 1.5991765727858425,
+        "load_current": -13.462721486088768
       }
     },
     {
       "battery_id": "B0033",
-      "cycle": 12,
-      "actual_rul": 176.0,
-      "raw_prediction": 171.96274777999773,
-      "displayed_prediction": 84.27148877429761,
-      "base_value": 46.376705625665245,
+      "cycle": 11,
+      "actual_rul": 177.0,
+      "raw_prediction": 156.04043073211622,
+      "displayed_prediction": 93.75185967040848,
+      "base_value": 45.48423515809315,
       "contributions": {
-        "cycle": 12.588773577156818,
-        "capacity": 43.14733796641043,
-        "initial_capacity": 20.678672798643696,
-        "temperature": 0.008949798812305095,
-        "load_current": 49.16230801330924
+        "cycle": 11.41489206884958,
+        "capacity": 42.177358265852874,
+        "initial_capacity": 13.091437508954153,
+        "temperature": 1.599076932611199,
+        "load_current": 42.27343079775527
       }
     },
     {
       "battery_id": "B0034",
       "cycle": 114,
       "actual_rul": 13.0,
-      "raw_prediction": 84.97803066049451,
-      "displayed_prediction": 114.24776021976389,
-      "base_value": 46.376705625665245,
+      "raw_prediction": 65.20195155759538,
+      "displayed_prediction": 99.43302967850768,
+      "base_value": 45.48423515809315,
       "contributions": {
-        "cycle": -4.740406792559535,
-        "capacity": 30.05040701209476,
-        "initial_capacity": 5.180906546308036,
-        "temperature": 0.009087298812298054,
-        "load_current": 8.101330970173702
+        "cycle": -20.195682408760135,
+        "capacity": 25.994688570084783,
+        "initial_capacity": -3.0017731661571627,
+        "temperature": 1.5991227659445366,
+        "load_current": 15.321360638390217
       }
     }
   ]

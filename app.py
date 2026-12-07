@@ -344,7 +344,7 @@ def evaluation():
             st.info(str(exc))
     with tab4:
         st.markdown("**Target:** first valid discharge whose capacity is at or below 80% of the reference at the same load, persists for three discharges and never recovers above 90%. RUL = that cycle minus the current cycle.")
-        st.markdown("**Validation:** outer leave-one-battery-out; inner 4-fold grouped CV selects among Ridge, Random Forest and XGBoost with snapshot + load or snapshot + curve features.")
+        st.markdown("**Validation:** outer leave-one-battery-out; inner leave-one-battery-out CV selects among Ridge, Random Forest, XGBoost and their average, with snapshot + load or snapshot + curve features.")
         st.markdown(f"**Labels changed from v3:** {ev['changed_labels_vs_v3']} batteries. See Lifecycle laboratory → Load-aware labels.")
         for limitation in ev["limitations"]:
             st.write("• " + limitation)

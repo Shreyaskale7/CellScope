@@ -82,3 +82,37 @@ def test_profile_integration_recovers_known_charge():
     stats = profile_stats(raw)
     assert stats["integrated_ah"] == pytest.approx(1.0, rel=0.01)
     assert stats["load_current_a"] == 2.0 and stats["min_voltage"] == pytest.approx(2.7)
+
+
+def test_validation_rejects_duplicate_and_nonconstant_initial_capacity():
+    import pytest
+    from battery_ml.history import validate_history
+    frame=pd.DataFrame(dict(battery_id=['A','A'],cycle=[1,1],capacity=[2,1.9],initial_capacity=[2,2],temperature=[24,24]))
+    with pytest.raises(ValueError,match='Duplicate'):validate_history(frame)
+    frame['cycle']=[1,2];frame['initial_capacity']=[2,3]
+    with pytest.raises(ValueError,match='constant'):validate_history(frame)
+
+
+def test_live_history_matches_playback():
+    from battery_ml.history_service import HistoryService
+    from battery_ml.data import load_cycles
+    from pathlib import Path
+    service=HistoryService()
+    full=load_cycles()
+    cell=full[full.battery_id=='B0042'].iloc[:20]
+    result=service.predict(cell)
+    saved=pd.read_csv(Path(__file__).resolve().parents[1]/'outputs/history/playback.csv')
+    row=saved[(saved.battery_id=='B0042')&(saved.cycle==cell.cycle.iloc[-1])&(saved.model==service.manifest['selected'])].iloc[0]
+    import pytest
+    assert result['results'][0]['predicted_rul']==pytest.approx(row.prediction)
+
+
+def test_history_upload_api():
+    from fastapi.testclient import TestClient
+    from backend.server import app
+    text='battery_id,cycle,capacity,initial_capacity,temperature\nA,1,2,2,24\nA,2,1.9,2,24\n'
+    with TestClient(app) as client:
+        response=client.post('/api/history/predict',files={'file':('history.csv',text)})
+        assert response.status_code==200
+        assert response.json()['results'][0]['observations']==2
+        assert client.post('/api/history/predict',files={'file':('bad.csv','wrong\n1')}).status_code==422

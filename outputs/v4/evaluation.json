@@ -1,24 +1,24 @@
 {
   "schema_version": 4,
   "seed": 42,
-  "created_utc": "2026-12-07T14:10:34.779776+00:00",
+  "created_utc": "2026-12-07T17:35:31.232630+00:00",
   "source_sha256": "503a1208c86d550a4313a833ef5d9ab4a4b4b1f468f5749d34b7db0fef1f5d0c",
   "selected_model": "XGBoost / snapshot + curve",
-  "live_model": "Random Forest / snapshot + load",
-  "selection_rule": "Grouped 4-fold CV mean per-battery MAE on all evaluated batteries; headline metrics come from nested leave-one-battery-out CV that repeats this selection without the held-out battery.",
+  "live_model": "Average of three / snapshot + load",
+  "selection_rule": "Leave-one-battery-out CV mean per-battery MAE on all evaluated batteries, over Ridge, Random Forest, XGBoost and their average; headline metrics come from nested leave-one-battery-out CV that repeats this selection without the held-out battery.",
   "headline": {
     "all": {
-      "macro_MAE": 16.180115104185752,
-      "MAE": 25.299451733324485,
-      "RMSE": 33.57133979836283,
-      "R2": 0.3183779213845771,
+      "macro_MAE": 16.925419476779993,
+      "MAE": 25.675565548510846,
+      "RMSE": 32.4699721348628,
+      "R2": 0.36236795714655856,
       "samples": 849
     },
     "live": {
-      "macro_MAE": 19.944471625573552,
-      "MAE": 29.570679012957967,
-      "RMSE": 38.0342986857886,
-      "R2": 0.12510259766105802,
+      "macro_MAE": 16.783071631163878,
+      "MAE": 24.419695677441112,
+      "RMSE": 30.043976816891682,
+      "R2": 0.4540898891041668,
       "samples": 849
     }
   },
@@ -29,28 +29,28 @@
           "stage": "Late life (RUL < 30)",
           "rows": 330,
           "batteries": 13,
-          "MAE": 13.770547386197954,
-          "bias": 10.200239898102538
+          "MAE": 18.03546379270307,
+          "bias": 13.47112541426442
         },
         {
           "stage": "Mid life (30\u2013100)",
           "rows": 411,
           "batteries": 10,
-          "MAE": 24.581554587307917,
-          "bias": -6.5052165555632255
+          "MAE": 24.35593055044475,
+          "bias": -3.7927080915519213
         },
         {
           "stage": "Early life (RUL > 100)",
           "rows": 108,
           "batteries": 3,
-          "MAE": 63.258656932996395,
-          "bias": -61.36419972927917
+          "MAE": 54.04226521167503,
+          "bias": -52.07923767348076
         }
       ],
       "spread": {
-        "prediction_std": 28.6591540436249,
+        "prediction_std": 30.433201698379847,
         "actual_std": 40.686728242775324,
-        "ratio": 0.7043858103462487
+        "ratio": 0.7479884230746379
       }
     },
     "live": {
@@ -59,28 +59,28 @@
           "stage": "Late life (RUL < 30)",
           "rows": 330,
           "batteries": 13,
-          "MAE": 19.52530380927845,
-          "bias": 15.314663105532038
+          "MAE": 17.19438702729094,
+          "bias": 11.991759264210966
         },
         {
           "stage": "Mid life (30\u2013100)",
           "rows": 411,
           "batteries": 10,
-          "MAE": 28.561947763657347,
-          "bias": -6.734919766046468
+          "MAE": 24.696768389322685,
+          "bias": -1.3588121881559574
         },
         {
           "stage": "Early life (RUL > 100)",
           "rows": 108,
           "batteries": 3,
-          "MAE": 64.10366383403942,
-          "bias": -61.8981137124586
+          "MAE": 45.44261206601733,
+          "bias": -43.47958452782307
         }
       ],
       "spread": {
-        "prediction_std": 30.485603272611897,
+        "prediction_std": 32.67990308938352,
         "actual_std": 40.686728242775324,
-        "ratio": 0.7492763510181032
+        "ratio": 0.8032079378411666
       }
     }
   },
@@ -113,6 +113,15 @@
       "samples": 849
     },
     {
+      "model": "Average of three",
+      "variant": "snapshot + load",
+      "macro_MAE": 17.045243327615285,
+      "MAE": 25.744298475213686,
+      "RMSE": 32.49400446034667,
+      "R2": 0.36142373387462234,
+      "samples": 849
+    },
+    {
       "model": "Ridge Regression",
       "variant": "snapshot + curve",
       "macro_MAE": 22.885954833088018,
@@ -138,15 +147,26 @@
       "RMSE": 31.398448047400425,
       "R2": 0.40375786063291197,
       "samples": 849
+    },
+    {
+      "model": "Average of three",
+      "variant": "snapshot + curve",
+      "macro_MAE": 17.129200035933025,
+      "MAE": 24.387654285606057,
+      "RMSE": 30.929744436926132,
+      "R2": 0.421425931523856,
+      "samples": 849
     }
   ],
   "final_selection_scores": {
-    "Ridge Regression / snapshot + load": 21.97978046079531,
-    "Random Forest / snapshot + load": 19.99351680305311,
-    "XGBoost / snapshot + load": 25.940841060777778,
-    "Ridge Regression / snapshot + curve": 26.676020070944613,
-    "Random Forest / snapshot + curve": 20.444715941440695,
-    "XGBoost / snapshot + curve": 19.74960117170328
+    "Ridge Regression / snapshot + load": 17.296160507955886,
+    "Random Forest / snapshot + load": 19.247268019820403,
+    "XGBoost / snapshot + load": 20.276929047048686,
+    "Average of three / snapshot + load": 17.045243327615285,
+    "Ridge Regression / snapshot + curve": 22.885954833088018,
+    "Random Forest / snapshot + curve": 18.518403948417088,
+    "XGBoost / snapshot + curve": 15.864789567848273,
+    "Average of three / snapshot + curve": 17.129200035933025
   },
   "per_battery": [
     {
@@ -158,37 +178,37 @@
     },
     {
       "battery_id": "B0006",
-      "MAE": 20.18602308860192,
-      "RMSE": 22.899189779104475,
-      "R2": -1.3279595673227202,
+      "MAE": 33.137140670320534,
+      "RMSE": 34.9280491581893,
+      "R2": -4.4160648967675415,
       "samples": 52
     },
     {
       "battery_id": "B0007",
-      "MAE": 22.871032016030675,
-      "RMSE": 25.58331995505054,
-      "R2": 0.41627089416054663,
+      "MAE": 25.455453690656416,
+      "RMSE": 27.47573685998239,
+      "R2": 0.32671918305552283,
       "samples": 116
     },
     {
       "battery_id": "B0018",
-      "MAE": 7.9273845688669855,
-      "RMSE": 10.607323159795152,
-      "R2": 0.7079421035267317,
+      "MAE": 6.8838114317725685,
+      "RMSE": 8.413630785269854,
+      "R2": 0.8162513095630354,
       "samples": 68
     },
     {
       "battery_id": "B0033",
-      "MAE": 48.13943916295632,
-      "RMSE": 54.25448116098661,
-      "R2": -0.1148750027640757,
+      "MAE": 48.879656664106285,
+      "RMSE": 51.707960541815346,
+      "R2": -0.012674248042394698,
       "samples": 178
     },
     {
       "battery_id": "B0034",
-      "MAE": 41.506718199641426,
-      "RMSE": 44.49800226673877,
-      "R2": -0.7358903030952855,
+      "MAE": 36.0976421314509,
+      "RMSE": 39.48228067732187,
+      "R2": -0.3666135191257951,
       "samples": 117
     },
     {
@@ -207,9 +227,9 @@
     },
     {
       "battery_id": "B0046",
-      "MAE": 3.0701387971639633,
-      "RMSE": 3.979828996615088,
-      "R2": 0.8284701576366025,
+      "MAE": 5.2866371385347435,
+      "RMSE": 6.099040574828415,
+      "R2": 0.5971587732581223,
       "samples": 32
     },
     {
@@ -228,9 +248,9 @@
     },
     {
       "battery_id": "B0054",
-      "MAE": 11.3687722055093,
-      "RMSE": 17.788150698337535,
-      "R2": 0.10108436003759635,
+      "MAE": 9.018123155654198,
+      "RMSE": 12.687699460800882,
+      "R2": 0.5426769386147529,
       "samples": 65
     },
     {
@@ -248,7 +268,7 @@
         "B0005"
       ],
       "chosen_all": "XGBoost / snapshot + curve",
-      "chosen_live": "Random Forest / snapshot + load",
+      "chosen_live": "Average of three / snapshot + load",
       "MAE": 20.963709487128504,
       "RMSE": 24.572531374784475,
       "R2": 0.22983507887147003,
@@ -259,11 +279,11 @@
       "test_batteries": [
         "B0006"
       ],
-      "chosen_all": "XGBoost / snapshot + curve",
+      "chosen_all": "Average of three / snapshot + curve",
       "chosen_live": "Ridge Regression / snapshot + load",
-      "MAE": 20.18602308860192,
-      "RMSE": 22.899189779104475,
-      "R2": -1.3279595673227202,
+      "MAE": 33.137140670320534,
+      "RMSE": 34.9280491581893,
+      "R2": -4.4160648967675415,
       "samples": 52
     },
     {
@@ -271,11 +291,11 @@
       "test_batteries": [
         "B0007"
       ],
-      "chosen_all": "XGBoost / snapshot + curve",
-      "chosen_live": "XGBoost / snapshot + load",
-      "MAE": 22.871032016030675,
-      "RMSE": 25.58331995505054,
-      "R2": 0.41627089416054663,
+      "chosen_all": "Average of three / snapshot + load",
+      "chosen_live": "Average of three / snapshot + load",
+      "MAE": 25.455453690656416,
+      "RMSE": 27.47573685998239,
+      "R2": 0.32671918305552283,
       "samples": 116
     },
     {
@@ -283,11 +303,11 @@
       "test_batteries": [
         "B0018"
       ],
-      "chosen_all": "Random Forest / snapshot + curve",
-      "chosen_live": "Random Forest / snapshot + load",
-      "MAE": 7.9273845688669855,
-      "RMSE": 10.607323159795152,
-      "R2": 0.7079421035267317,
+      "chosen_all": "XGBoost / snapshot + curve",
+      "chosen_live": "Average of three / snapshot + load",
+      "MAE": 6.8838114317725685,
+      "RMSE": 8.413630785269854,
+      "R2": 0.8162513095630354,
       "samples": 68
     },
     {
@@ -295,11 +315,11 @@
       "test_batteries": [
         "B0033"
       ],
-      "chosen_all": "Random Forest / snapshot + load",
-      "chosen_live": "Random Forest / snapshot + load",
-      "MAE": 48.13943916295632,
-      "RMSE": 54.25448116098661,
-      "R2": -0.1148750027640757,
+      "chosen_all": "XGBoost / snapshot + curve",
+      "chosen_live": "Ridge Regression / snapshot + load",
+      "MAE": 48.879656664106285,
+      "RMSE": 51.707960541815346,
+      "R2": -0.012674248042394698,
       "samples": 178
     },
     {
@@ -307,11 +327,11 @@
       "test_batteries": [
         "B0034"
       ],
-      "chosen_all": "Random Forest / snapshot + curve",
-      "chosen_live": "Random Forest / snapshot + load",
-      "MAE": 41.506718199641426,
-      "RMSE": 44.49800226673877,
-      "R2": -0.7358903030952855,
+      "chosen_all": "Average of three / snapshot + load",
+      "chosen_live": "Average of three / snapshot + load",
+      "MAE": 36.0976421314509,
+      "RMSE": 39.48228067732187,
+      "R2": -0.3666135191257951,
       "samples": 117
     },
     {
@@ -320,7 +340,7 @@
         "B0041"
       ],
       "chosen_all": "XGBoost / snapshot + curve",
-      "chosen_live": "Random Forest / snapshot + load",
+      "chosen_live": "Average of three / snapshot + load",
       "MAE": 0.1347192128499349,
       "RMSE": 0.17166249238464215,
       "R2": 0.955797983062439,
@@ -332,7 +352,7 @@
         "B0045"
       ],
       "chosen_all": "XGBoost / snapshot + curve",
-      "chosen_live": "Random Forest / snapshot + load",
+      "chosen_live": "Average of three / snapshot + load",
       "MAE": 11.563263130187988,
       "RMSE": 12.703053276840754,
       "R2": -18.559704552030862,
@@ -343,11 +363,11 @@
       "test_batteries": [
         "B0046"
       ],
-      "chosen_all": "XGBoost / snapshot + curve",
-      "chosen_live": "Random Forest / snapshot + load",
-      "MAE": 3.0701387971639633,
-      "RMSE": 3.979828996615088,
-      "R2": 0.8284701576366025,
+      "chosen_all": "Average of three / snapshot + curve",
+      "chosen_live": "Average of three / snapshot + load",
+      "MAE": 5.2866371385347435,
+      "RMSE": 6.099040574828415,
+      "R2": 0.5971587732581223,
       "samples": 32
     },
     {
@@ -356,7 +376,7 @@
         "B0047"
       ],
       "chosen_all": "XGBoost / snapshot + curve",
-      "chosen_live": "Random Forest / snapshot + load",
+      "chosen_live": "Average of three / snapshot + load",
       "MAE": 8.904391414240786,
       "RMSE": 9.772493527243581,
       "R2": -1.7296982055539507,
@@ -368,7 +388,7 @@
         "B0048"
       ],
       "chosen_all": "XGBoost / snapshot + curve",
-      "chosen_live": "Random Forest / snapshot + load",
+      "chosen_live": "Average of three / snapshot + load",
       "MAE": 5.672636995996748,
       "RMSE": 6.626733353582322,
       "R2": 0.5984012407550318,
@@ -379,11 +399,11 @@
       "test_batteries": [
         "B0054"
       ],
-      "chosen_all": "Random Forest / snapshot + load",
-      "chosen_live": "Random Forest / snapshot + load",
-      "MAE": 11.3687722055093,
-      "RMSE": 17.788150698337535,
-      "R2": 0.10108436003759635,
+      "chosen_all": "Average of three / snapshot + load",
+      "chosen_live": "Average of three / snapshot + load",
+      "MAE": 9.018123155654198,
+      "RMSE": 12.687699460800882,
+      "R2": 0.5426769386147529,
       "samples": 65
     },
     {
@@ -392,7 +412,7 @@
         "B0055"
       ],
       "chosen_all": "XGBoost / snapshot + curve",
-      "chosen_live": "Random Forest / snapshot + load",
+      "chosen_live": "Average of three / snapshot + load",
       "MAE": 8.033268075240287,
       "RMSE": 10.072110367847255,
       "R2": 0.6251943081449649,
@@ -540,7 +560,7 @@
     "recovery_limit": 0.9
   },
   "changed_labels_vs_v3": 21,
-  "validation_absolute_error_p90": 64.83715218990247,
+  "validation_absolute_error_p90": 53.091831800792214,
   "versions": {
     "python": "3.13.13",
     "numpy": "2.2.4",

@@ -65,8 +65,8 @@ AI assistance (Claude Code) was used for implementation support. State this acco
 
     | | Error per unseen battery | Pooled R² |
     |---|---:|---:|
-    | Best overall (XGBoost + curve) | 16.2 cycles | **+0.32** |
-    | Live model (Random Forest + load) | 19.9 cycles | +0.13 |
+    | Selection among all (final: XGBoost + curve) | 16.9 cycles | +0.36 |
+    | Live model (average of three + load) | **16.8 cycles** | **+0.45** |
 
     v3 reported −2.84, measured on invalid labels.
 11. **Explainability:** permutation importance (capacity ratio, cycle, mean-voltage drop, temperature rise) and a live Shapley chart.
@@ -75,7 +75,7 @@ AI assistance (Claude Code) was used for implementation support. State this acco
 
 ## Questions to prepare for
 
-**Why did R² go from −2.84 to +0.32? Did you just tune until it looked good?** No. v3's test labels were wrong: B0042 and B0044 "ended life" at a load switch, and B0041's reference was an aborted 0.056 Ah discharge. v4 fixes the labels and evaluates every battery as unseen data, with model selection repeated inside each fold. The numbers are not directly comparable, and the README says so.
+**Why did R² go from −2.84 to +0.36–0.45? Did you just tune until it looked good?** No. v3's test labels were wrong: B0042 and B0044 "ended life" at a load switch, and B0041's reference was an aborted 0.056 Ah discharge. v4 fixes the labels and evaluates every battery as unseen data, with model selection repeated inside each fold. The numbers are not directly comparable, and the README says so.
 
 **Why nested leave-one-battery-out instead of a train/test split?** Every battery has been inspected during development, so no untouched test set exists. With 13 batteries, a fixed 3-battery test split is noisy. Nested CV uses every battery once as unseen data, and never selects a model using the battery it is scored on.
 
@@ -83,7 +83,9 @@ AI assistance (Claude Code) was used for implementation support. State this acco
 
 **What is dQ/dV (incremental capacity) and why does it show aging?** It measures how much charge is delivered per volt of voltage drop. Peaks correspond to electrode phase transitions. As the cell ages (lithium loss, active-material loss), the peak shrinks and shifts. The ratio of the current peak to the reference peak was the strongest curve feature.
 
-**Why is the live model different from the best model?** The best model needs a raw discharge curve. A user entering five numbers has no curve, so the app uses the best snapshot + load model. Both are evaluated with the same nested protocol.
+**Why is the live model different from the best model?** The best model needs a raw discharge curve. A user entering five numbers has no curve, so the app uses the best snapshot + load model, the average of Ridge, Random Forest and XGBoost. Both are evaluated with the same nested protocol.
+
+**Why an average of three models?** With only 12 training batteries, the choice of a single model is noisy: an earlier run picked Random Forest (19.9 cycles) although Ridge did better on held-out batteries. Averaging the three reduces that variance. It was added as a candidate and chosen by the same nested selection, giving 16.8 cycles (R² 0.45).
 
 **What do the Shapley values mean?** Each input's contribution to the raw prediction relative to an average prediction over 40 reference measurements. With five inputs, all 32 coalitions are computed exactly, so contributions add up to the prediction. They describe the model, not physical causation.
 
