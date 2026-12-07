@@ -11,11 +11,13 @@ This is a **research prototype for an AIML project**, not a certified battery ma
 
 ## Start locally
 
-Tested with Python 3.13.13. From the repository root:
+Needs **Python 3.13** (tested with 3.13.13) and Git. The clone is about 600 MB because it includes the NASA dataset.
 
 ~~~powershell
+git clone https://github.com/Shreyaskale7/CellScope.git
+cd CellScope
 python -m venv .venv
-.\.venv\Scripts\Activate.ps1
+.\.venv\Scripts\Activate.ps1      # macOS/Linux: source .venv/bin/activate
 python -m pip install -r requirements-dev.txt
 python scripts/train_v4.py        # ~4 minutes: nested CV, final models, explanations
 python -m pytest -q
@@ -32,6 +34,12 @@ python -m streamlit run app.py --server.address 127.0.0.1 --server.port 8501
 ~~~
 
 Open [the dashboard](http://127.0.0.1:8501) or [API documentation](http://127.0.0.1:8001/api/docs). Committed v4 models work immediately with the pinned environment. Retrain when dependency versions change, then restart the API. There is no silent fallback or automatic training at startup.
+
+If something goes wrong:
+- **`Activate.ps1` is blocked by execution policy:** run `Set-ExecutionPolicy -Scope Process Bypass` in that terminal, or skip activation and use `.\.venv\Scripts\python` in place of `python`.
+- **Several Pythons are installed:** create the environment with `py -3.13 -m venv .venv` on Windows, or `python3.13 -m venv .venv` on macOS/Linux.
+- **The clone stops with `early EOF`:** this is a network interruption on the large download. Run the clone again.
+- **"Port … is already in use":** another copy is running. Stop it, or start the services on other ports with the two-terminal commands and set `BACKEND_URL` for the dashboard.
 
 ## Dashboard
 
